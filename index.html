@@ -999,6 +999,128 @@ tbody td.strong {
   color: var(--accent-text);
 }
 
+/* Daily Tabelog Restaurant Recommendation & Baby-Care Facility Boxes */
+.dining-box {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: #FFFBF7;
+  border: 1px solid #EAD7CA;
+  border-left: 3.5px solid var(--accent);
+}
+
+.dining-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.dining-title {
+  font-weight: 700;
+  font-size: 15.5px;
+  color: var(--ink);
+}
+
+.tabelog-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  font-family: "Google Sans Code", "Noto Sans TC", monospace;
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.dining-desc {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.66;
+  color: var(--ink2);
+}
+
+.baby-care-box {
+  margin-top: 12px;
+  padding: 11px 14px;
+  border-radius: 14px;
+  background: #F1F7FA;
+  border: 1px solid #CFE1EC;
+  border-left: 3.5px solid #2A6F97;
+  font-size: 14px;
+  line-height: 1.62;
+  color: var(--ink2);
+}
+
+.baby-care-box strong {
+  color: #184E77;
+}
+
+/* 5-Day Dining Summary Grid */
+.dining-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.dining-card {
+  background: var(--surface);
+  border: 1px solid var(--hair);
+  border-radius: 22px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dining-card-day {
+  font-family: "Google Sans Code", "Noto Sans TC", monospace;
+  font-size: 12.5px;
+  color: var(--accent-text);
+  font-weight: 500;
+}
+
+.dining-card-name {
+  font-family: "Fraunces", "Noto Serif TC", serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.32;
+  color: var(--ink);
+  margin: 0;
+}
+
+.dining-card-meta {
+  font-size: 13.5px;
+  color: var(--mute);
+  line-height: 1.55;
+}
+
+.dining-card-body {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--ink2);
+  margin: 0;
+}
+
+.dining-card-foot {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--hair);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--mute);
+}
+
 /* Pull quote */
 .pull-quote {
   font-family: "Fraunces", "Noto Serif TC", serif;
@@ -1188,12 +1310,18 @@ tbody td.strong {
   .heritage-grid {
     grid-template-columns: 1fr;
   }
+  .dining-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
   .cols-3 {
     grid-template-columns: 1fr;
   }
 }
 
 @media (max-width: 767px) {
+  .dining-summary-grid {
+    grid-template-columns: 1fr;
+  }
   .top-nav-inner {
     flex-direction: column;
     align-items: stretch;
@@ -1284,6 +1412,7 @@ tbody td.strong {
     <div class="nav-pills">
       <a class="nav-pill" href="#bookings">預訂總覽</a>
       <a class="nav-pill" href="#pace">車程圖表</a>
+      <a class="nav-pill" href="#dining">每日高分餐廳</a>
       <a class="nav-pill" href="#itinerary">逐日行程</a>
       <a class="nav-pill" href="#heritage">景點歷史圖鑑</a>
       <a class="nav-pill" href="#checklist">行前清單</a>
@@ -1295,9 +1424,9 @@ tbody td.strong {
 <main id="top" class="page">
   <header class="grid">
     <div class="span-10">
-      <p class="eyebrow">OKAYAMA FAMILY ROAD TRIP · 2027/02/10 – 02/14 · 4 大 1 小（含兩位 60 歲長輩 &amp; 10 個月嬰兒）</p>
+      <p class="eyebrow">OKAYAMA FAMILY ROAD TRIP · 2027/02/10 – 02/14 · 4 大 1 小（含兩位 65 歲長輩 &amp; 10 個月嬰兒）</p>
       <h1>2027 年 2 月岡山五天四夜：全程平地與室內暖活的三代同遊自駕指南</h1>
-      <p class="deck">已整合台灣虎航機票、岡山市區獨棟 Airbnb 與 TOYOTA 雪胎休旅車確認資訊，並收錄全行程 12 座核心景點與備案地標的實景攝影與歷史典故。個人訂位代號、民宿門牌、房東電話與確認信連結均已加密隱藏，輸入家族密碼即可開啟檢視。</p>
+      <p class="deck">已整合台灣虎航機票、岡山市區獨棟 Airbnb 與 TOYOTA 雪胎休旅車確認資訊，並收錄全行程 12 座核心景點與備案地標的實景攝影與歷史典故，同時加入 WORKMAN Plus、Sports DEPO 採購動線、每日 Tabelog 高分長輩友善餐廳，以及各景點換尿布與泡奶／哺乳指南。個人訂位代號、民宿門牌、房東電話與確認信連結均已加密隱藏，輸入家族密碼即可開啟檢視。</p>
     </div>
 
     <div class="span-12 verdict-strip">
@@ -1476,12 +1605,12 @@ tbody td.strong {
   <!-- 車程節奏圖表 -->
   <section id="pace" class="sec grid">
     <div class="col-1-4">
-      <h2>五日車程節奏：單日駕駛不超過 65 分鐘</h2>
-      <p>岡山與倉敷景點分布極為緊湊，以大元站旁的西古松獨棟民宿為中心放射狀出遊最省力。每天累積行車時間控制在 35 至 65 分鐘，確保 10 個月寶寶不會因久坐安全座椅而煩躁，兩位 60 歲長輩每天下午都能回屋歇腳。</p>
+      <h2>五日車程節奏：單日駕駛不超過 70 分鐘</h2>
+      <p>岡山與倉敷景點分布極為緊湊，以大元站旁的西古松獨棟民宿為中心放射狀出遊最省力。即使納入總社 WORKMAN Plus 與岡山伊島 Sports DEPO，每天累積行車時間仍控制在 45 至 70 分鐘內，確保 10 個月寶寶不會因久坐安全座椅而煩躁，兩位 65 歲長輩每天下午都能回屋歇腳。</p>
     </div>
     <div class="col-5-12">
       <figure>
-        <p class="fig-title">五日行程每日累積駕駛時間控制在 35 至 65 分鐘，保留充裕午休與哺乳空檔</p>
+        <p class="fig-title">五日行程每日累積駕駛時間控制在 45 至 70 分鐘，保留充裕午休與哺乳空檔</p>
         <svg viewBox="0 0 680 380" width="100%" role="img" aria-label="五日行程每日預估駕駛時間長條圖">
           <line x1="150" y1="44" x2="620" y2="44" stroke="#D5DCE0" stroke-width="1"/>
           <line x1="150" y1="316" x2="620" y2="316" stroke="#11161A" stroke-width="1.2"/>
@@ -1502,31 +1631,94 @@ tbody td.strong {
           <rect x="150" y="64" width="294" height="28" rx="4" fill="#1E3A5F"/>
           <text x="454" y="83" font-family="Google Sans Code, Noto Sans TC, monospace" font-size="14" fill="#11161A">約 50 分鐘</text>
 
-          <text x="138" y="138" text-anchor="end" font-family="Plus Jakarta Sans, Noto Sans TC, sans-serif" font-size="14" font-weight="600" fill="#11161A">2/11 倉敷・Outlet</text>
-          <rect x="150" y="118" width="382" height="28" rx="4" fill="#B34722"/>
-          <text x="542" y="137" font-family="Google Sans Code, Noto Sans TC, monospace" font-size="14" fill="#8A2E0F" font-weight="500">約 65 分鐘</text>
+          <text x="138" y="138" text-anchor="end" font-family="Plus Jakarta Sans, Noto Sans TC, sans-serif" font-size="14" font-weight="600" fill="#11161A">2/11 倉敷・阿智</text>
+          <rect x="150" y="118" width="382" height="28" rx="4" fill="#1E3A5F"/>
+          <text x="542" y="137" font-family="Google Sans Code, Noto Sans TC, monospace" font-size="14" fill="#11161A">約 65 分鐘</text>
 
-          <text x="138" y="192" text-anchor="end" font-family="Plus Jakarta Sans, Noto Sans TC, sans-serif" font-size="14" font-weight="600" fill="#11161A">2/12 吉備路草莓</text>
-          <rect x="150" y="172" width="382" height="28" rx="4" fill="#1E3A5F"/>
-          <text x="542" y="191" font-family="Google Sans Code, Noto Sans TC, monospace" font-size="14" fill="#11161A">約 65 分鐘</text>
+          <text x="138" y="192" text-anchor="end" font-family="Plus Jakarta Sans, Noto Sans TC, sans-serif" font-size="14" font-weight="600" fill="#11161A">2/12 吉備路・WM</text>
+          <rect x="150" y="172" width="411" height="28" rx="4" fill="#B34722"/>
+          <text x="571" y="191" font-family="Google Sans Code, Noto Sans TC, monospace" font-size="14" fill="#8A2E0F" font-weight="500">約 70 分鐘</text>
 
-          <text x="138" y="246" text-anchor="end" font-family="Plus Jakarta Sans, Noto Sans TC, sans-serif" font-size="14" font-weight="600" fill="#11161A">2/13 後樂園・城</text>
-          <rect x="150" y="226" width="206" height="28" rx="4" fill="#1E3A5F"/>
-          <text x="366" y="245" font-family="Google Sans Code, Noto Sans TC, monospace" font-size="14" fill="#11161A">約 35 分鐘</text>
+          <text x="138" y="246" text-anchor="end" font-family="Plus Jakarta Sans, Noto Sans TC, sans-serif" font-size="14" font-weight="600" fill="#11161A">2/13 名園・DEPO</text>
+          <rect x="150" y="226" width="294" height="28" rx="4" fill="#1E3A5F"/>
+          <text x="454" y="245" font-family="Google Sans Code, Noto Sans TC, monospace" font-size="14" fill="#11161A">約 50 分鐘</text>
 
-          <text x="138" y="300" text-anchor="end" font-family="Plus Jakarta Sans, Noto Sans TC, sans-serif" font-size="14" font-weight="600" fill="#11161A">2/14 退房・還車</text>
-          <rect x="150" y="280" width="235" height="28" rx="4" fill="#1E3A5F"/>
-          <text x="395" y="299" font-family="Google Sans Code, Noto Sans TC, monospace" font-size="14" fill="#11161A">約 40 分鐘</text>
+          <text x="138" y="300" text-anchor="end" font-family="Plus Jakarta Sans, Noto Sans TC, sans-serif" font-size="14" font-weight="600" fill="#11161A">2/14 百名店・還車</text>
+          <rect x="150" y="280" width="265" height="28" rx="4" fill="#1E3A5F"/>
+          <text x="425" y="299" font-family="Google Sans Code, Noto Sans TC, monospace" font-size="14" fill="#11161A">約 45 分鐘</text>
         </svg>
-        <figcaption>單位：分鐘。估算依據機場、岡山市區西古松民宿、倉敷及總社之間的平面與國道一般車程，不含塞車或中途休息。</figcaption>
+        <figcaption>單位：分鐘。估算依據機場、岡山市區西古松民宿、倉敷、總社 WORKMAN Plus 及岡山伊島 Sports DEPO 之間的平面與國道一般車程，不含塞車或中途休息。</figcaption>
       </figure>
+    </div>
+  </section>
+
+  <!-- 每日 Tabelog 高分長輩友善餐廳總覽 -->
+  <section id="dining" class="sec">
+    <h2>每日 Tabelog 高分餐廳提案：溫潤合台灣人口味・適合 65 歲長輩</h2>
+    <p class="measure">挑選原則以「熱湯軟麵／現炊釜飯／鮮甜海鮮茶泡飯、少生冷重鹹、好停車或有室內座位、且避開當日公休」為標準（Day 1 班機 14:35 抵達故規劃晚餐，Day 2–5 皆為午餐主方案）。</p>
+
+    <div class="dining-summary-grid">
+      <article class="dining-card">
+        <div class="dining-card-day">DAY 1 晚餐 · 2/10（週三）</div>
+        <h3 class="dining-card-name">吾妻寿司 さんすて岡山店</h3>
+        <div class="dining-card-meta"><span class="tabelog-pill">Tabelog 約 3.42</span> · 11:00–22:00（無休）</div>
+        <p class="dining-card-body">1912 年創業岡山百年老舖。招牌「岡山ばら寿司」將溫潤壽司飯鋪滿穴子、鰆魚、蝦與醋漬蔬菜，口味鮮甜不生冷；亦有豆皮、玉子與茶碗蒸（備案：同在 AEON 7F 的「一人一釜五穀」釜炊烤魚定食）。</p>
+        <div class="dining-card-foot">
+          <span>岡山站 2F（與 AEON 地下連通）</span>
+          <button type="button" class="copy-btn" data-copy="086-227-7337">複製 086-227-7337</button>
+        </div>
+      </article>
+
+      <article class="dining-card">
+        <div class="dining-card-day">DAY 2 午餐 · 2/11（週四・建國紀念日）</div>
+        <h3 class="dining-card-name">お食事処 鶴形（料理旅館 鶴形）</h3>
+        <div class="dining-card-meta"><span class="tabelog-pill">Tabelog 約 3.4–3.5</span> · 11:00–14:00（週一休）</div>
+        <p class="dining-card-body">1744 年江戶老町家。招牌「名物鯛茶漬け」先吃胡麻鯛魚再沖入熱茶變鮮美茶泡飯，另有「蔬菜天婦羅＋稻庭烏龍麵」溫熱暖胃（平價高分備案：元祖「ぶっかけうどん ふるいち 仲店」Tabelog 約 3.60）。</p>
+        <div class="dining-card-foot">
+          <span>倉敷美觀地區中央（建議訂位）</span>
+          <button type="button" class="copy-btn" data-copy="086-424-1635">複製 086-424-1635</button>
+        </div>
+      </article>
+
+      <article class="dining-card">
+        <div class="dining-card-day">DAY 3 午餐 · 2/12（週五）</div>
+        <h3 class="dining-card-name">よこた手打うどん（總社）</h3>
+        <div class="dining-card-meta"><span class="tabelog-pill">Tabelog 約 3.49</span> · 10:30–20:00（週一休）</div>
+        <p class="dining-card-body">昭和 47 年創業吉備路老牌名店。柴魚小魚乾高湯清甜合台灣長輩胃口，Q 彈手打烏龍麵搭現炸蝦天婦羅與「現炊料多釜飯」定食，長輩軟好入口且份量十足（小盛即一般碗量）。</p>
+        <div class="dining-card-foot">
+          <span>總社市井手 1134-11（附專用停車場）</span>
+          <button type="button" class="copy-btn" data-copy="0866-92-4472">複製 0866-92-4472</button>
+        </div>
+      </article>
+
+      <article class="dining-card">
+        <div class="dining-card-day">DAY 4 午餐 · 2/13（週六）</div>
+        <h3 class="dining-card-name">旬彩 はや斗</h3>
+        <div class="dining-card-meta"><span class="tabelog-pill">Tabelog 約 3.57</span> · 11:00–14:00（週一休）</div>
+        <p class="dining-card-body">京都與飯店出身主廚掌勺的高評價旬菜和食，店內為<strong>無障礙空間並備有獨立個室包廂</strong>，帶 10 個月寶寶與 65 歲長輩用餐極為自在。四季魚鮮「はや斗御膳」清雅細緻（建議提前預約）。</p>
+        <div class="dining-card-foot">
+          <span>岡山市中區浜 3-8-60（免費車位 13 格）</span>
+          <button type="button" class="copy-btn" data-copy="086-230-1154">複製 086-230-1154</button>
+        </div>
+      </article>
+
+      <article class="dining-card">
+        <div class="dining-card-day">DAY 5 午餐 · 2/14（週日）</div>
+        <h3 class="dining-card-name">たぬき屋 東古松店</h3>
+        <div class="dining-card-meta"><span class="tabelog-pill">Tabelog 約 3.66 百名店</span> · 11:00–15:00（週四休）</div>
+        <p class="dining-card-body">榮獲「うどん WEST 百名店」的在地超人氣烏龍麵，離西古松民宿僅 3–5 分鐘！小魚乾昆布熱湯甘醇清甜，可自選地瓜天婦羅、蔬菜天婦羅與關東煮，蛋奶素長輩也能自在挑選（機場備案：岡山機場 2F「手打うどん 桃太郎」Tabelog 3.30）。</p>
+        <div class="dining-card-foot">
+          <span>岡山市北區東古松 2-2-1（車位 19–20 格）</span>
+          <button type="button" class="copy-btn" data-copy="086-233-4470">複製 086-233-4470</button>
+        </div>
+      </article>
     </div>
   </section>
 
   <!-- 逐日行程 -->
   <section id="itinerary" class="sec">
-    <h2>逐日行程規劃：兼顧 60 歲長輩體力、歷史深度與嬰兒作息</h2>
-    <p class="measure">2 月岡山平均氣溫約 1°C 至 10°C（<a href="https://weatherspark.com/m/143255/2/Average-Weather-in-February-in-Okayama-Japan" target="_blank" rel="noopener noreferrer">WeatherSpark</a>），晴天率高但早晚偏冷。以下每日皆內嵌景點實景、歷史故事摘要與車用導航電話一鍵複製按鈕；手機閱讀時可點擊下方天數按鈕快速篩選單日行程。</p>
+    <h2>逐日行程規劃：兼顧 65 歲長輩體力、歷史深度與嬰兒作息</h2>
+    <p class="measure">2 月岡山平均氣溫約 1°C 至 10°C（<a href="https://weatherspark.com/m/143255/2/Average-Weather-in-February-in-Okayama-Japan" target="_blank" rel="noopener noreferrer">WeatherSpark</a>），晴天率高但早晚偏冷。以下每日皆內嵌景點實景、歷史故事摘要、嬰兒換尿布／餵奶／泡奶資訊、每日精選 Tabelog 高分餐廳與車用導航電話一鍵複製按鈕；手機閱讀時可點擊下方天數按鈕快速篩選單日行程。</p>
 
     <div class="day-filter-bar" role="tablist" aria-label="依天數篩選行程">
       <button type="button" class="day-tab active" data-day-filter="all">全部 5 天</button>
@@ -1553,14 +1745,39 @@ tbody td.strong {
           <li>
             <span class="slot-time">14:35</span><span class="slot-head">抵達岡山桃太郎機場 (OKJ) 並前往 TOYOTA 租車取車</span>
             <p class="slot-desc">搭乘 IT214 抵達後辦理入境（<strong>重要：務必在護照取得入境許可印章</strong>，TOYOTA 櫃檯交車時必查驗）。15:00 至 <a href="https://rent.toyota.co.jp/zh-tw/" target="_blank" rel="noopener noreferrer">TOYOTA 租車岡山機場店</a> 領取 VOXY Hybrid，現場確認嬰兒安全座椅角度與雪地輪胎胎壓。</p>
+            <div class="baby-care-box">
+              <div class="baby-care-title">嬰兒照護｜岡山機場 OKJ（1F–3F 哺乳室・提供熱水泡奶）</div>
+              <p class="baby-care-text">國際線 1F 入境大廳、國內線 2F 登機區與 3F 均設有哺乳室及尿布台，其中 <strong>1F 與 2F 哺乳室備有調乳用熱水</strong>，建議提領行李前先幫寶寶換尿布並補滿保溫瓶熱水再搭接駁車取車。</p>
+            </div>
           </li>
           <li>
             <span class="slot-time">16:00</span><span class="slot-head">入住 <span class="masked-chip is-locked" data-secret-text="airbnb_name" data-masked-text="西古松獨棟民宿">西古松獨棟民宿</span> 卸行李休息</span>
-            <p class="slot-desc">從機場開車約 30–35 分鐘抵達 <span class="secret-link-slot is-locked" data-secret-href="airbnb_map_url" data-secret-text="airbnb_day1_link" data-masked-text="🔒 西古松獨棟民宿（解鎖開啟地圖）">🔒 西古松獨棟民宿（解鎖開啟地圖）</span>。房源備有 2 個免費停車位，從大門鑰匙盒取鑰匙進屋，先讓長輩歇息並餵寶寶喝奶或副食品。</p>
+            <p class="slot-desc">從機場開車約 30–35 分鐘抵達 <span class="secret-link-slot is-locked" data-secret-href="airbnb_map_url" data-secret-text="airbnb_day1_link" data-masked-text="🔒 西古松獨棟民宿（解鎖開啟地圖）">🔒 西古松獨棟民宿（解鎖開啟地圖）</span>。房源備有 2 個免費停車位，從大門鑰匙盒取鑰匙進屋，先讓 65 歲長輩歇息並餵寶寶喝奶或副食品。</p>
+            <div class="baby-care-box">
+              <div class="baby-care-title">嬰兒照護｜西古松獨棟民宿（廚房熱水・私密哺乳與休息）</div>
+              <p class="baby-care-text">獨棟三房空間可讓寶寶安心爬行與午睡，利用廚房熱水壺現煮泡奶與清潔奶瓶，出門前務必裝滿保溫瓶（日本部分景點僅提供哺乳室，未必備有調乳熱水）。</p>
+            </div>
           </li>
           <li>
             <span class="slot-time">17:30</span><span class="slot-head">永旺夢樂城岡山 (AEON MALL Okayama) 晚餐與超市補給</span>
-            <p class="slot-desc">車程僅 8–10 分鐘。<a href="https://tw.aeonmall.global/mall/okayama" target="_blank" rel="noopener noreferrer">永旺夢樂城岡山</a> 備有 <a href="https://en.aeonmall.global/mall/okayama/services-facilities" target="_blank" rel="noopener noreferrer">哺乳室、無障礙廁所與大型電梯</a>。晚餐於 6–7F 餐廳街選擇豆腐鍋物、和食或烏龍麵（兼顧長輩清淡與蛋奶素），餐後至 1F AEON STYLE 超市（營業至 23:00）購買隔日早餐與寶寶用品。</p>
+            <p class="slot-desc">車程僅 8–10 分鐘。<a href="https://tw.aeonmall.global/mall/okayama" target="_blank" rel="noopener noreferrer">永旺夢樂城岡山</a> 全館平緩推車好行，先帶長輩享用岡山在地風味晚餐，餐後至 1F AEON STYLE 超市（營業至 23:00）購買隔日早餐、鮮奶、水果與寶寶尿布備品。</p>
+            <div class="dining-box">
+              <div class="dining-head">
+                <span class="dining-badge">Day 1 Tabelog 高分晚餐</span>
+                <span class="dining-name">吾妻寿司 さんすて岡山店（JR 岡山站さんすて南館 2F）</span>
+                <span class="dining-score">Tabelog 約 3.42</span>
+              </div>
+              <p class="dining-desc">百年老舖分支，看板「岡山祭典散壽司（岡山ばら寿司）」將瀨戶內海蒸穴子、蝦與季節時蔬鋪在溫潤醋飯上，口味清鮮不膩且免啃魚刺，十分符合台灣人與 65 歲長輩口味；蛋奶素或偏好熱食者可改至 AEON MALL 7F <strong>「一人一釜 五穀」</strong>（現炊釜飯與豆腐定食，對面即餐廳街無障礙洗手間）。</p>
+              <div class="dining-meta">
+                <span><strong>營業：</strong>11:00–22:00（無公休）</span>
+                <span><strong>導航電話（AEON／岡山站鄰近）：</strong><strong class="mono">086-227-7337</strong></span>
+                <button type="button" class="copy-btn" data-copy="086-227-7337">複製餐廳電話</button>
+              </div>
+            </div>
+            <div class="baby-care-box">
+              <div class="baby-care-title">嬰兒照護｜永旺夢樂城岡山（2F–7F 共 6 處嬰兒室・有熱水）</div>
+              <p class="baby-care-text">館內 <strong>2F 至 7F 每層樓均設有「赤ちゃんルーム（嬰兒室）」</strong>，內含獨立哺乳隔間、尿布台與<strong>免費調乳熱水器</strong>；6–7F 餐廳街旁即可直接泡奶與更換尿布。</p>
+            </div>
             <div class="spot-history-inline">
               <div class="spot-thumb" data-lightbox data-caption="永旺夢樂城岡山外觀實景（來源：AEON MALL Okayama 官網）">
                 <img src="https://tw.aeonmall.global/_next/image?url=https%3A%2F%2F4ltg152e5bckmge3.public.blob.vercel-storage.com%2Fassets%2Fimages%2Fokayama%2Findex%2Fimg-kv_1.jpg&w=3840&q=75" alt="永旺夢樂城岡山外觀實景" loading="lazy" referrerpolicy="no-referrer">
@@ -1609,10 +1826,14 @@ tbody td.strong {
                 </div>
               </div>
             </div>
+            <div class="baby-care-box">
+              <div class="baby-care-title">嬰兒照護｜倉敷美觀地區（倉敷館 2F・觀光休憩所 2F・請自備保溫瓶熱水）</div>
+              <p class="baby-care-text">運河旁的 <strong>倉敷館観光案内所 2F</strong>（設電梯、哺乳室、尿布台與洗手台，09:00–18:00）及 <strong>倉敷市観光休憩所 2F</strong>（09:00–17:30，洽 1F 櫃檯開啟）皆可用於餵奶與換尿布，<strong>倉敷物語館</strong>亦有無障礙換尿布台與和室借用。惟觀光案內所多不提供熱水，泡奶請用保溫瓶熱水，或順道至相鄰的 Ario 倉敷補充。</p>
+            </div>
           </li>
           <li>
             <span class="slot-time">10:45</span><span class="slot-head">阿智神社（鶴形山）參拜與購買特色御守（分組行動）</span>
-            <p class="slot-desc"><strong>三代同遊分工建議：</strong>上山參道需爬約 182 階石階（米壽坂、還曆坂、除厄坂），且山頂車道極窄僅容單車身通行（車位僅約 15 格），<strong>切勿開 VOXY 休旅車上山</strong>。建議由兩位 60 歲長輩與 10 個月寶寶留在山下運河旁咖啡廳或 <a href="https://www.okayama-japan.jp/en/spot/10804" target="_blank" rel="noopener noreferrer">倉敷市觀光休憩所</a> 吹暖氣歇腳；1–2 位年輕家人從東側參道步行上山參拜並至授與所（<strong>09:00–17:00</strong>）挑選特色御守，來回約 30–40 分鐘即可下山會合。</p>
+            <p class="slot-desc"><strong>三代同遊分工建議：</strong>上山參道需爬約 182 階石階（米壽坂、還曆坂、除厄坂），且山頂車道極窄僅容單車身通行（車位僅約 15 格），<strong>切勿開 VOXY 休旅車上山</strong>。建議由兩位 65 歲長輩與 10 個月寶寶留在山下運河旁咖啡廳或 <a href="https://www.okayama-japan.jp/en/spot/10804" target="_blank" rel="noopener noreferrer">倉敷市觀光休憩所</a> 吹暖氣歇腳；1–2 位年輕家人從東側參道步行上山參拜並至授與所（<strong>09:00–17:00</strong>）挑選特色御守，來回約 30–40 分鐘即可下山會合。</p>
             <div class="spot-history-inline">
               <div class="spot-thumb" data-lightbox data-caption="阿智神社拜殿與境內實景（來源：阿智神社官網）">
                 <img src="https://achi.or.jp/wp-content/uploads/160512-110356.jpg" alt="阿智神社拜殿實景" loading="lazy" referrerpolicy="no-referrer">
@@ -1652,7 +1873,7 @@ tbody td.strong {
                 </div>
                 <div class="omamori-body">
                   <div class="omamori-name">星海守・長輩平安御守</div>
-                  <p class="omamori-desc">「星海守」以獵戶座三星與海洋呈現主祭神宗像三女神的交通安全與旅途守護；現場亦另有祈求健康長壽的「病気平癒守」與「厄除南天弓守」可替 60 歲長輩挑選。</p>
+                  <p class="omamori-desc">「星海守」以獵戶座三星與海洋呈現主祭神宗像三女神的交通安全與旅途守護；現場亦另有祈求健康長壽的「病気平癒守」與「厄除南天弓守」可替 65 歲長輩挑選。</p>
                 </div>
               </article>
             </div>
@@ -1660,10 +1881,31 @@ tbody td.strong {
             <div class="omamori-warn">
               <strong>台灣入境檢疫提醒：</strong>阿智神社另有售「阿知の藤実守」，官方明確標註內含真實紫藤種子（real wisteria seeds）。因台灣植物檢疫規定嚴禁攜帶植物種子入境，請避免購買該款種子御守，改選購上方蕾絲或織布御守即可安心帶回。
             </div>
+            <div class="baby-care-box">
+              <div class="baby-care-title">嬰兒照護｜阿智神社（山頂無哺乳室・寶寶請留山下）</div>
+              <p class="baby-care-text">鶴形山頂社殿區<strong>無專用哺乳室與尿布交換台</strong>，加上需走 182 階石階推車無法通行，請讓寶寶與長輩留在山下倉敷館 2F 或觀光休憩所等候並完成換尿布／餵奶。</p>
+            </div>
           </li>
           <li>
-            <span class="slot-time">12:15</span><span class="slot-head">MITSUI OUTLET PARK 倉敷 &amp; Ario 倉敷午餐與親子休憩</span>
-            <p class="slot-desc">開車約 5 分鐘即達（兩館共約 2,600 個車位）。在此享用午餐並利用 <a href="https://mitsui-shopping-park.com/tw/mop/kurashiki/info/child.html" target="_blank" rel="noopener noreferrer">三井 Outlet 倉敷嬰兒設施</a>（哺乳室提供熱水泡奶、尿布台與親子廁所）。午後長輩可於室內咖啡廳小憩，其餘成員輕鬆逛街。</p>
+            <span class="slot-time">12:15</span><span class="slot-head">倉敷美觀午餐 × MITSUI OUTLET PARK 倉敷 &amp; Ario 倉敷</span>
+            <p class="slot-desc">上山組下山會合後，先於美觀地區入口享用高分和食午餐（亦可使用附近飯店／商場平面車位），餐後開車約 5 分鐘至兩館相通的倉敷三井 Outlet 與 Ario 倉敷（共約 2,600 個車位），長輩可於暖氣室內咖啡廳歇息，其餘家人逛街採買。</p>
+            <div class="dining-box">
+              <div class="dining-head">
+                <span class="dining-badge">Day 2 Tabelog 高分午餐</span>
+                <span class="dining-name">お食事処 鶴形（美觀地區入口・倉敷中央通側）</span>
+                <span class="dining-score">Tabelog 約 3.4–3.5</span>
+              </div>
+              <p class="dining-desc">當地老字號町家和食，招牌為<strong>名物「鯛茶漬け」（鯛魚茶泡飯）</strong>及可換搭手打烏龍麵或天婦羅的午間御膳，湯頭高雅溫熱、口味接近台灣海鮮粥／清湯麵，非常適合 65 歲長輩；<strong>假日親民備案</strong>（無需等久、推車方便）可選美觀旁的<strong>「ぶっかけうどん ふるいち 仲店」</strong>（Tabelog 約 3.60，電話 <span class="mono">086-422-2389</span>）。</p>
+              <div class="dining-meta">
+                <span><strong>營業：</strong>11:00–14:00（週一休，2/11 國定假日預計正常營業）</span>
+                <span><strong>導航電話：</strong><strong class="mono">086-424-1635</strong></span>
+                <button type="button" class="copy-btn" data-copy="086-424-1635">複製餐廳電話</button>
+              </div>
+            </div>
+            <div class="baby-care-box">
+              <div class="baby-care-title">嬰兒照護｜三井 Outlet 倉敷 &amp; Ario 倉敷（提供熱水泡奶・推車友善）</div>
+              <p class="baby-care-text"><a href="https://mitsui-shopping-park.com/tw/mop/kurashiki/info/child.html" target="_blank" rel="noopener noreferrer">三井 Outlet 倉敷 1F 服務台後方及咖啡區旁</a>設有哺乳室、尿布台與<strong>調乳用熱水</strong>；連通的 <strong>Ario 倉敷 1F（餐廳區廁所旁）與 2F（中央廣場／美食街廁所旁）</strong>同樣備有熱水器、尿布台與親子廁所，午後換奶補水最便利。</p>
+            </div>
             <div class="spot-history-inline">
               <div class="spot-thumb" data-lightbox data-caption="MITSUI OUTLET PARK 倉敷園區實景（來源：岡山觀光WEB）">
                 <img src="https://www.okayama-kanko.jp/lsc/upfile/spot/0001/0319/10319_1_l.jpg" alt="MITSUI OUTLET PARK 倉敷實景" loading="lazy" referrerpolicy="no-referrer">
@@ -1680,7 +1922,7 @@ tbody td.strong {
           </li>
           <li>
             <span class="slot-time">17:30</span><span class="slot-head">返回岡山市區晚餐</span>
-            <p class="slot-desc">避開假日夜間車潮提前回市區，於大元或岡山車站周邊享用家庭式和食晚餐（或外帶回民宿舒適共餐）。</p>
+            <p class="slot-desc">避開假日夜間車潮提前回市區，於大元或岡山車站周邊享用家庭式和食晚餐（或外帶熱食回民宿舒適共餐）。</p>
           </li>
         </ul>
       </div>
@@ -1690,11 +1932,11 @@ tbody td.strong {
     <div id="day3" class="day-block" data-day="day3">
       <div class="day-meta">
         <div class="day-date">DAY 3 · 2027/02/12（週五）</div>
-        <h3 class="day-title">吉備津彥神社平地參拜 × 溫室草莓採果 × 備中國分寺</h3>
-        <p class="day-note">特別挑選「吉備津彥神社」取代階梯較多的吉備津神社，平地參道對 60 歲長輩膝蓋與推車最友善，順路銜接溫暖的高設溫室採果。</p>
+        <h3 class="day-title">吉備津彥神社平地參拜 × 溫室草莓採果 × 備中國分寺 × WORKMAN Plus</h3>
+        <p class="day-note">特別挑選「吉備津彥神社」取代階梯較多的吉備津神社，平地參道對 65 歲長輩膝蓋與推車最友善，順路銜接溫暖的高設溫室採果與最順路的 <strong>WORKMAN Plus 岡山総社店</strong>。</p>
         <div class="day-badges">
-          <span class="badge">累積車程約 65 分</span>
-          <span class="badge warm">免彎腰高設草莓・全程平緩</span>
+          <span class="badge">累積車程約 70 分</span>
+          <span class="badge warm">免彎腰高設草莓・最順路 WORKMAN</span>
         </div>
       </div>
       <div class="day-schedule">
@@ -1715,10 +1957,31 @@ tbody td.strong {
                 </div>
               </div>
             </div>
+            <div class="baby-care-box">
+              <div class="baby-care-title">嬰兒照護｜吉備津彥神社（1F 祈禱殿周邊・免費借推車）</div>
+              <p class="baby-care-text">社境 1F 及祈禱殿周邊設有<strong>哺乳室、尿布交換台</strong>並可向社務所洽詢借用嬰兒推車，境內無階梯；惟未設置調乳熱水機，請先以保溫瓶備水。</p>
+            </div>
           </li>
           <li>
-            <span class="slot-time">10:30</span><span class="slot-head">農マル園芸 吉備路農園 高設草莓採果 &amp; 午餐</span>
-            <p class="slot-desc">約 15 分鐘抵達 <a href="https://www.noumaru.jp/index_kibiji.html" target="_blank" rel="noopener noreferrer">農マル園芸 吉備路農園</a>。全區採「高設栽培」架高草莓槽，長輩免彎腰、走道平坦可推嬰兒車（務必提前於 <a href="http://noumaru.jp/yoyaku.html" target="_blank" rel="noopener noreferrer">官網預約時段</a>）。採果後可在園區內花園咖啡廳與石窯披薩屋用午餐，並逛農產直賣所買伴手禮。</p>
+            <span class="slot-time">10:30</span><span class="slot-head">農マル園芸 吉備路農園 高設草莓採果 &amp; 總社手打烏龍麵午餐</span>
+            <p class="slot-desc">約 15 分鐘抵達 <a href="https://www.noumaru.jp/index_kibiji.html" target="_blank" rel="noopener noreferrer">農マル園芸 吉備路農園</a>。全區採「高設栽培」架高草莓槽，長輩免彎腰、走道平坦可推嬰兒車（務必提前於 <a href="http://noumaru.jp/yoyaku.html" target="_blank" rel="noopener noreferrer">官網預約時段</a>）。採果與買農產品後，約 <strong>11:50</strong> 開車 5 分鐘至總社高評價烏龍麵老舖用餐。</p>
+            <div class="dining-box">
+              <div class="dining-head">
+                <span class="dining-badge">Day 3 Tabelog 高分午餐</span>
+                <span class="dining-name">よこた手打うどん（總社市井手・附停車場）</span>
+                <span class="dining-score">Tabelog 約 3.49</span>
+              </div>
+              <p class="dining-desc">總社代表性手打烏龍麵老店，每日現切麵條彈牙滑順卻不過硬，溫熱昆布柴魚高湯配現炸蔬菜天婦羅（可為蛋奶素長輩單點素湯／清麵）非常討喜；備有專用平面停車位免久走。</p>
+              <div class="dining-meta">
+                <span><strong>營業：</strong>10:30–20:00（週一公休，2/12 週五正常營業）</span>
+                <span><strong>導航電話：</strong><strong class="mono">0866-92-4472</strong></span>
+                <button type="button" class="copy-btn" data-copy="0866-92-4472">複製餐廳電話</button>
+              </div>
+            </div>
+            <div class="baby-care-box">
+              <div class="baby-care-title">嬰兒照護｜農マル園芸 吉備路農園（認證「赤ちゃんの駅」完整哺乳室）</div>
+              <p class="baby-care-text">園區為總社市登錄的「赤ちゃんの駅（寶寶車站）」，設有<strong>獨立上鎖哺乳室、尿布台與專用尿布垃圾桶</strong>；建議在離開園區前往下一站前先幫寶寶換好尿布，保溫瓶熱水請於民宿先備妥。</p>
+            </div>
             <div class="spot-history-inline">
               <div class="spot-thumb" data-lightbox data-caption="農マル園芸吉備路農園高設栽培草莓溫室實景（來源：農マル園芸官網）">
                 <img src="https://www.noumaru.jp/images/taiken/f-ichigo1.jpg" alt="農マル園芸吉備路農園高設栽培草莓溫室實景" loading="lazy" referrerpolicy="no-referrer">
@@ -1735,7 +1998,11 @@ tbody td.strong {
           </li>
           <li>
             <span class="slot-time">13:30</span><span class="slot-head">備中國分寺（吉備路五重塔）平地散步（或回暖備案：鷲羽山與兒島）</span>
-            <p class="slot-desc">開車 5 分鐘至備中國分寺周邊平地田園散步拍照，不爬坡不走階梯，15:00 前回民宿讓寶寶午睡。<em>備案：若當天氣溫回暖且長輩想看海，可改往南開車約 40 分鐘至 <a href="https://www.okayama-japan.jp/en/spot/10761" target="_blank" rel="noopener noreferrer">鷲羽山展望台</a> 遠眺瀨戶大橋與 <a href="https://www.westjr.co.jp/global/en/ticket/setouchi/spot/setouchi.html" target="_blank" rel="noopener noreferrer">兒島牛仔褲街</a>（海邊風大請加穿防風外套）。</em></p>
+            <p class="slot-desc">飯後開車約 5 分鐘至備中國分寺周邊平地田園散步拍照，不爬坡不走階梯。<em>備案：若當天氣溫回暖且長輩想看海，可改往南開車約 40 分鐘至 <a href="https://www.okayama-japan.jp/en/spot/10761" target="_blank" rel="noopener noreferrer">鷲羽山展望台</a> 遠眺瀨戶大橋與 <a href="https://www.westjr.co.jp/global/en/ticket/setouchi/spot/setouchi.html" target="_blank" rel="noopener noreferrer">兒島牛仔褲街</a>（海邊風大請加穿防風外套）。</em></p>
+            <div class="baby-care-box">
+              <div class="baby-care-title">嬰兒照護｜備中國分寺（對街観光案内所・備案鷲羽山 2F 哺乳室）</div>
+              <p class="baby-care-text">寺院境內無獨立哺乳室，若有換尿布需求可使用對街「吉備路もてなしの館」周邊多目的廁所，或驅車 5 分鐘回農マル園芸寶寶車站。<strong>（若走海景備案）</strong>「鷲羽山レストハウス 2F」設有翻新獨立哺乳室及尿布台無障礙廁所。</p>
+            </div>
             <div class="spot-history-inline">
               <div class="spot-thumb" data-lightbox data-caption="備中國分寺五重塔實景（來源：岡山觀光WEB）">
                 <img src="https://www.okayama-kanko.jp/lsc/upfile/spot/0001/0754/10754_2_l.jpg" alt="備中國分寺五重塔實景" loading="lazy" referrerpolicy="no-referrer">
@@ -1750,6 +2017,19 @@ tbody td.strong {
               </div>
             </div>
           </li>
+          <li>
+            <span class="slot-time">14:15</span><span class="slot-head">WORKMAN Plus 岡山総社店 機能外套／防寒鞋順路採買</span>
+            <p class="slot-desc">距離農マル園芸與備中國分寺僅約 <strong>5–10 分鐘車程</strong>（總社市門田 97-1，營業 <strong>07:00–20:00</strong>，附 13 格免費平面車位），完全順著返回岡山市區方向、零繞路！館內平地寬敞無階梯，非常適合幫長輩添購高 CP 值防風羽絨背心、發熱中層或防滑保暖鞋；約 15:15 返抵民宿讓寶寶午睡。<em>（備註：若 Day 3 改走兒島看海備案，可改去「WORKMAN Plus 倉敷児島店」<span class="mono">086-473-5366</span> 同樣順路。）</em></p>
+            <div class="baby-care-box">
+              <div class="baby-care-title">嬰兒照護｜WORKMAN Plus 岡山総社店（路面店無哺乳室・VOXY 車內銜接）</div>
+              <p class="baby-care-text">路邊專門店無獨立哺乳室，建議<strong>離開農マル園芸寶寶車站前即先完成換尿布與喝奶</strong>；若臨時需要泡奶，於停車場暖氣車室（VOXY Hybrid）使用保溫瓶處理，或開 20 分鐘直返西古松民宿。</p>
+            </div>
+            <div class="spot-meta-row" style="margin-top: 10px;">
+              <span>WORKMAN Plus 岡山総社店：<strong class="mono">0866-93-6455</strong></span>
+              <button type="button" class="copy-btn" data-copy="0866-93-6455">複製總社店電話</button>
+              <button type="button" class="copy-btn" data-copy="086-473-5366">複製兒島店電話（備案）</button>
+            </div>
+          </li>
         </ul>
       </div>
     </div>
@@ -1758,11 +2038,11 @@ tbody td.strong {
     <div id="day4" class="day-block" data-day="day4">
       <div class="day-meta">
         <div class="day-date">DAY 4 · 2027/02/13（週六）</div>
-        <h3 class="day-title">日本三大名園「岡山後樂園」× 岡山城 × 岡山神社</h3>
-        <p class="day-note">車程僅 12–15 分鐘，購入「後樂園＋岡山城聯票 ¥800」省時又實惠，且岡山城天守閣內建電梯可直達 4 樓。</p>
+        <h3 class="day-title">岡山後樂園 × 岡山城 × 岡山神社 × Sports DEPO 岡山伊島店</h3>
+        <p class="day-note">市區名園與名城皆平緩好行，岡山城天守閣內建電梯可直達 4 樓。午後順路往北開 8–10 分鐘至岡山市區唯一分店 <strong>Sports DEPO 岡山伊島店</strong> 採購運動／保暖裝備。</p>
         <div class="day-badges">
-          <span class="badge">累積車程約 35 分</span>
-          <span class="badge warm">岡山城電梯直達 4F・全區平緩</span>
+          <span class="badge">累積車程約 50 分</span>
+          <span class="badge warm">岡山城電梯直達 4F・Sports DEPO</span>
         </div>
       </div>
       <div class="day-schedule">
@@ -1783,10 +2063,31 @@ tbody td.strong {
                 </div>
               </div>
             </div>
+            <div class="baby-care-box">
+              <div class="baby-care-title">嬰兒照護｜岡山後樂園（正門 1F 哺乳室・園內亭舍支援・請帶保溫瓶）</div>
+              <p class="baby-care-text">正門服務區 1F 設有<strong>哺乳室與尿布台</strong>（含無障礙廁所換尿布床）；若逛至園區深處需要餵奶，亦可向園內工作人員申請開放無人使用的「亭舍」和室使用。園內無熱水機，請先自備保溫瓶熱水。</p>
+            </div>
           </li>
           <li>
-            <span class="slot-time">12:00</span><span class="slot-head">月見橋周邊午餐與岡山城（烏城）參觀</span>
-            <p class="slot-desc">午餐後經月見橋進入 <a href="https://okayama-castle.jp/guide-en/" target="_blank" rel="noopener noreferrer">岡山城天守閣</a>（09:00–17:30）。2022 年「令和大改修」翻新後內部設施新穎，<strong>電梯可直達 1 至 4 樓</strong>主要展區（5–6 樓頂層為階梯，可由年輕人輪流上去拍照，長輩與寶寶在室內休息區等候）。</p>
+            <span class="slot-time">12:00</span><span class="slot-head">旬彩 はや斗（高分無障礙日本料理午餐）× 岡山城天守閣參觀</span>
+            <p class="slot-desc">逛完後樂園後開車約 3 分鐘（就近旭川東側）享用講究四季旬味的日本料理午餐，接著停回後樂園／烏城周邊進入 <a href="https://okayama-castle.jp/guide-en/" target="_blank" rel="noopener noreferrer">岡山城天守閣</a>（09:00–17:30）。2022 年「令和大改修」翻新後設施新穎，<strong>電梯可直達 1 至 4 樓</strong>主要展區（5–6 樓頂層為階梯，可由年輕人輪流上去拍照，長輩與寶寶在室內休息區等候）。</p>
+            <div class="dining-box">
+              <div class="dining-head">
+                <span class="dining-badge">Day 4 Tabelog 高分午餐</span>
+                <span class="dining-name">旬彩 はや斗（岡山市中區浜・後樂園車程 3 分）</span>
+                <span class="dining-score">Tabelog 約 3.57</span>
+              </div>
+              <p class="dining-desc">當地口碑極佳的現代和食料理，午間提供岡山品牌魚貝與柔和炊飯、燉煮時蔬定食（<strong>全館無障礙動線＋獨立個室</strong>，備 13 格免費停車位，輪椅／嬰兒車皆可直接推進座位）；口味清爽不厚重，65 歲長輩與嬰兒同行最從容。</p>
+              <div class="dining-meta">
+                <span><strong>營業：</strong>11:00–14:00（週一及第 2 週日休，2/13 週六正常營業）</span>
+                <span><strong>導航電話：</strong><strong class="mono">086-230-1154</strong></span>
+                <button type="button" class="copy-btn" data-copy="086-230-1154">複製餐廳電話</button>
+              </div>
+            </div>
+            <div class="baby-care-box">
+              <div class="baby-care-title">嬰兒照護｜岡山城天守閣（B1F 尿布台・哺餵建議於後樂園或車內）</div>
+              <p class="baby-care-text">岡山城天守閣 B1F 多目的廁所配有<strong>尿布交換台</strong>，並設有電梯直達 1–4 樓；館內暫無專用哺乳室，如需餵奶或熱水建議先於後樂園 1F 或在車內／天滿屋百貨（車程 5 分）嬰兒室完成。</p>
+            </div>
             <div class="spot-history-inline">
               <div class="spot-thumb" data-lightbox data-caption="岡山城黑色天守閣（烏城）外觀實景（來源：岡山縣官方觀光指南）">
                 <img src="https://place.matcha-jp.com/resize/1280x2000/2025/07/15-11-35-37-100142d160dda3812b1d0091fb2316b3c39e.webp?w=656" alt="岡山城黑色天守閣外觀實景" loading="lazy" referrerpolicy="no-referrer">
@@ -1817,10 +2118,22 @@ tbody td.strong {
                 </div>
               </div>
             </div>
+            <div class="baby-care-box">
+              <div class="baby-care-title">嬰兒照護｜岡山神社（無專用哺乳室・停留約 20 分鐘）</div>
+              <p class="baby-care-text">歷史古社境內平坦可推車，但<strong>未設哺乳室與尿布台</strong>；建議於岡山城 B1F 先確認尿布，參拜祈福後直接驅車前往 Sports DEPO 或回程順路進入市區商場。</p>
+            </div>
           </li>
           <li>
-            <span class="slot-time">15:30</span><span class="slot-head">岡山表町商店街或返 AEON 最後採買</span>
-            <p class="slot-desc">採買吉備糰子、白桃果凍、岡山晴王葡萄加工品等伴手禮後回民宿整理行李，避開最後一天早上的倉促感。</p>
+            <span class="slot-time">15:15</span><span class="slot-head">スポーツデポ 岡山伊島店（Sports DEPO）採購運動與冬季裝備</span>
+            <p class="slot-desc">從岡山神社往北開車僅約 <strong>8–10 分鐘</strong>即可抵達岡山市唯一分店——<strong>Sports DEPO 岡山伊島店</strong>（岡山市北區伊島町 2-9-43，營業 <strong>10:00–21:00</strong>，附大型平面專屬停車場）。賣場全平面無障礙，方便挑選慢跑健走鞋、運動羽絨與親子機能服；逛完順路開約 10 分鐘經市區道路即可返回西古松民宿打包行李（視需求可順道補逛 AEON MALL）。</p>
+            <div class="baby-care-box">
+              <div class="baby-care-title">嬰兒照護｜Sports DEPO 岡山伊島店（路面商場・8–10 分返民宿或 AEON）</div>
+              <p class="baby-care-text">賣場為單層路面店型，未保證設有專用調乳室；若長輩先行回車上或進店挑鞋時寶寶需換尿布／泡奶，可於停車場 VOXY 車內以保溫瓶應急，或採買完僅開 8–10 分鐘直返西古松民宿／AEON MALL（2F–7F 皆有熱水嬰兒室）。</p>
+            </div>
+            <div class="spot-meta-row" style="margin-top: 10px;">
+              <span>Sports DEPO 岡山伊島店：<strong class="mono">086-251-2515</strong></span>
+              <button type="button" class="copy-btn" data-copy="086-251-2515">複製導航電話</button>
+            </div>
           </li>
         </ul>
       </div>
@@ -1830,26 +2143,47 @@ tbody td.strong {
     <div id="day5" class="day-block" data-day="day5">
       <div class="day-meta">
         <div class="day-date">DAY 5 · 2027/02/14（週日）</div>
-        <h3 class="day-title">悠閒退房、機場前午餐與準時還車</h3>
-        <p class="day-note">回程 IT215 為 15:25 起飛，13:00 準時於機場旁 TOYOTA 還車後，時間非常從容。</p>
+        <h3 class="day-title">悠閒退房、百名店烏龍麵早午餐與準時還車</h3>
+        <p class="day-note">回程 IT215 為 15:25 起飛，10:00 退房後先於民宿旁 5 分鐘車程的 Tabelog 百名店「たぬき屋 東古松店」早午餐，時間充裕不趕車。</p>
         <div class="day-badges">
-          <span class="badge">累積車程約 40 分</span>
+          <span class="badge">累積車程約 45 分</span>
           <span class="badge warm">13:00 還車・優先行李</span>
         </div>
       </div>
       <div class="day-schedule">
         <ul class="slot-list">
           <li>
-            <span class="slot-time">10:00</span><span class="slot-head">退房並前往早午餐／國道 53 號沿途家庭餐廳</span>
-            <p class="slot-desc">10:00 前完成退房並將鑰匙放回大門鑰匙盒。之後可就近於岡山市區咖啡廳早午餐，或往北行駛國道 53 號朝岡山機場方向前進，於沿途家庭餐廳悠閒享用午餐。</p>
+            <span class="slot-time">10:00</span><span class="slot-head">退房並前往民宿旁「たぬき屋 東古松店」早午餐（11:00 開門）</span>
+            <p class="slot-desc">10:00 前完成退房、裝滿保溫瓶熱水並將鑰匙放回大門鑰匙盒。先至鄰近咖啡廳坐著喝茶，<strong>11:00</strong> 直接開 3–5 分鐘到同區的超人氣百名店用午餐（避開長途行車餓肚子）。</p>
+            <div class="dining-box">
+              <div class="dining-head">
+                <span class="dining-badge">Day 5 Tabelog 百名店午餐</span>
+                <span class="dining-name">たぬき屋 東古松店（岡山市北區東古松・民宿車程 5 分）</span>
+                <span class="dining-score">Tabelog 約 3.66 百名店</span>
+              </div>
+              <p class="dining-desc">榮獲 Tabelog 烏龍麵 WEST 百名店殊榮的名店！自助取餐動線寬敞（49 席＋19–20 格專屬車位），溫潤醬油清湯、軟彈不卡牙的烏龍麵與現炸野菜天婦羅極受長輩喜愛，且蛋奶素家人可安心選擇「清烏龍麵＋現炸蔬菜天婦羅」。<em>（若提早開往機場：機場航廈 2F 有「手打うどん 桃太郎」Tabelog 3.30 可作備案）</em></p>
+              <div class="dining-meta">
+                <span><strong>營業：</strong>11:00–15:00（週四公休，2/14 週日正常營業）</span>
+                <span><strong>導航電話：</strong><strong class="mono">086-233-4470</strong></span>
+                <button type="button" class="copy-btn" data-copy="086-233-4470">複製餐廳電話</button>
+              </div>
+            </div>
+            <div class="baby-care-box">
+              <div class="baby-care-title">嬰兒照護｜退房與午餐段（民宿先換奶裝水・餐廳備有兒童椅與大車位）</div>
+              <p class="baby-care-text">退房前請先於西古松民宿替寶寶完成一次餵奶與換尿布，並以廚房熱水煮沸裝滿保溫瓶；たぬき屋旁多為平面專屬車位，上下推車與車內補給十分順手。</p>
+            </div>
           </li>
           <li>
             <span class="slot-time">12:45</span><span class="slot-head">加滿油並於 13:00 準時歸還 VOXY Hybrid</span>
-            <p class="slot-desc">於岡山機場周邊加油站加滿油（保留收據），13:00 前至 TOYOTA 租車岡山機場店還車並搭接駁車至航廈。</p>
+            <p class="slot-desc">飯後沿國道 53 號北上，於岡山機場周邊加油站加滿油（保留收據），13:00 前至 TOYOTA 租車岡山機場店還車並搭接駁車至航廈。</p>
           </li>
           <li>
             <span class="slot-time">15:25</span><span class="slot-head">搭乘 IT215 返回桃園國際機場</span>
             <p class="slot-desc">辦理託運（已含優先行李與充足重量，且機上已預訂排骨飯、炒米粉、蛋奶素及肉燥糯米飯等餐點），17:30 平安返抵桃園機場 T1。</p>
+            <div class="baby-care-box">
+              <div class="baby-care-title">嬰兒照護｜岡山機場 OKJ 回程登機前（1F／2F 調乳熱水・登機前最終換尿布）</div>
+              <p class="baby-care-text">入關前於國際線 1F 哺乳室使用<strong>調乳熱水機</strong>泡奶與換尿布（2F 國內線側與 3F 亦設有哺乳室）；進國際線候機室後空間較精簡，建議在通關前完成所有寶寶準備，起飛前備妥奶瓶或安撫奶嘴減輕耳壓。</p>
+            </div>
           </li>
         </ul>
       </div>
@@ -2114,7 +2448,8 @@ tbody td.strong {
       <li><span class="masked-chip is-locked" data-secret-text="toyota_source_label" data-masked-text="TOYOTA 租車預約確認單 •••••••••••">TOYOTA 租車預約確認單 •••••••••••</span>：<span class="secret-link-slot is-locked" data-secret-href="toyota_url" data-secret-text="gmail_car_label" data-masked-text="🔒 Gmail 租車確認信（解鎖後開啟）">🔒 Gmail 租車確認信（解鎖後開啟）</span>｜<a href="https://rent.toyota.co.jp/zh-tw/" target="_blank" rel="noopener noreferrer">TOYOTA Rent a Car 官網</a></li>
       <li>倉敷美觀地區與觀光設施：<a href="https://www.okayama-japan.jp/en/spot/10736" target="_blank" rel="noopener noreferrer">倉敷美觀地區官方介紹</a>｜<a href="https://www.okayama-japan.jp/tw/spot/10808" target="_blank" rel="noopener noreferrer">倉敷常春藤廣場</a>｜<a href="https://achi.or.jp/" target="_blank" rel="noopener noreferrer">阿智神社官網</a>｜<a href="https://achi.or.jp/juyohin" target="_blank" rel="noopener noreferrer">阿智神社授與品（花纏守・童守・星海守）</a>｜<a href="https://www.kurashiki-tabi.jp/for/en/bikan.html" target="_blank" rel="noopener noreferrer">Kurashiki Sightseeing Official</a>｜<a href="https://www.okayama-japan.jp/en/spot/10804" target="_blank" rel="noopener noreferrer">倉敷市觀光休憩所資訊</a>｜<a href="https://www.okayama-kanko.jp/spot/10319" target="_blank" rel="noopener noreferrer">MITSUI OUTLET PARK 倉敷（岡山觀光WEB）</a>｜<a href="https://mitsui-shopping-park.com/tw/mop/kurashiki/info/child.html" target="_blank" rel="noopener noreferrer">三井 Outlet 倉敷親子設施</a></li>
       <li>岡山市區與吉備路景點：<a href="https://okayama-korakuen.jp/section/english/" target="_blank" rel="noopener noreferrer">岡山後樂園官網</a>｜<a href="https://okayama-castle.jp/guide-en/" target="_blank" rel="noopener noreferrer">岡山城官網</a>｜<a href="https://www.okayama-japan.jp/en/spot/13481" target="_blank" rel="noopener noreferrer">岡山城官方介紹</a>｜<a href="https://tw.aeonmall.global/mall/okayama" target="_blank" rel="noopener noreferrer">永旺夢樂城岡山</a>｜<a href="https://www.noumaru.jp/taiken.html" target="_blank" rel="noopener noreferrer">農マル園芸 吉備路農園草莓採果</a>｜<a href="https://www.okayama-kanko.jp/spot/10754" target="_blank" rel="noopener noreferrer">備中國分寺（岡山觀光WEB）</a>｜<a href="https://www.okayama-japan.jp/en/spot/10761" target="_blank" rel="noopener noreferrer">鷲羽山展望台</a></li>
-      <li>順路神社資訊：<a href="https://www.kibitsuhiko.or.jp/" target="_blank" rel="noopener noreferrer">吉備津彥神社官網</a>｜<a href="https://www.okayama-japan.jp/tw/spot/10623" target="_blank" rel="noopener noreferrer">吉備津彥神社觀光介紹</a>｜<a href="https://www.okayama-jinjya.or.jp/" target="_blank" rel="noopener noreferrer">岡山神社官網</a>｜<a href="https://www.okayama-japan.jp/tw/spot/10627" target="_blank" rel="noopener noreferrer">岡山神社觀光介紹</a></li>
+      <li>順路神社與採購分店：<a href="https://www.kibitsuhiko.or.jp/" target="_blank" rel="noopener noreferrer">吉備津彥神社官網</a>｜<a href="https://www.okayama-japan.jp/tw/spot/10623" target="_blank" rel="noopener noreferrer">吉備津彥神社觀光介紹</a>｜<a href="https://www.okayama-jinjya.or.jp/" target="_blank" rel="noopener noreferrer">岡山神社官網</a>｜<a href="https://www.okayama-japan.jp/tw/spot/10627" target="_blank" rel="noopener noreferrer">岡山神社觀光介紹</a>｜<a href="https://www.workman.co.jp/" target="_blank" rel="noopener noreferrer">WORKMAN 日本官網（岡山総社店／倉敷児島店）</a>｜<a href="https://www.alpen-group.jp/" target="_blank" rel="noopener noreferrer">Alpen Group／Sports DEPO 官網（岡山伊島店）</a></li>
+      <li>餐廳與親子設施參考：<a href="https://tabelog.com/" target="_blank" rel="noopener noreferrer">Tabelog 美食評分參考（吾妻寿司・お食事処 鶴形・よこた手打うどん・旬彩 はや斗・たぬき屋 東古松店）</a>｜<a href="https://en.aeonmall.global/mall/okayama/services-facilities" target="_blank" rel="noopener noreferrer">AEON MALL 岡山嬰兒室設施</a>｜<a href="https://mitsui-shopping-park.com/tw/mop/kurashiki/info/child.html" target="_blank" rel="noopener noreferrer">三井 Outlet 倉敷調乳設施</a></li>
       <li>氣候參考：<a href="https://weatherspark.com/m/143255/2/Average-Weather-in-February-in-Okayama-Japan" target="_blank" rel="noopener noreferrer">WeatherSpark — Okayama February Weather</a></li>
     </ol>
   </section>
