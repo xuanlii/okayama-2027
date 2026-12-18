@@ -1299,6 +1299,155 @@ tbody td.strong {
   transform: translateY(0);
 }
 
+/* Google Maps route viewer & day quick-actions */
+.route-map-panel {
+  margin-top: 40px;
+  padding: 24px;
+  border: 1px solid var(--hair);
+  border-radius: 24px;
+  background: #FAFBFB;
+}
+
+.route-map-panel h3 {
+  margin: 0 0 6px;
+}
+
+.route-tabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  margin: 16px 0 14px;
+  scrollbar-width: none;
+}
+
+.route-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.route-tab {
+  border: 1px solid var(--hair);
+  background: #fff;
+  color: var(--ink2);
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 13.5px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.route-tab:hover {
+  border-color: var(--accent-2);
+  color: var(--ink);
+}
+
+.route-tab.active {
+  background: var(--accent-2);
+  color: #fff;
+  border-color: var(--accent-2);
+}
+
+.route-meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: #fff;
+  border: 1px solid var(--hair);
+  margin-bottom: 14px;
+}
+
+.route-stops {
+  font-size: 14px;
+  color: var(--ink);
+  line-height: 1.55;
+  flex: 1 1 340px;
+}
+
+.route-stops .badge {
+  margin-right: 8px;
+}
+
+.route-open-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background 0.16s ease;
+}
+
+.route-open-btn:hover {
+  background: var(--accent-text);
+  color: #fff;
+}
+
+.route-iframe-wrap {
+  width: 100%;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid var(--hair);
+  background: #E9EEF0;
+}
+
+.route-iframe-wrap iframe {
+  display: block;
+  width: 100%;
+  height: 460px;
+  border: 0;
+}
+
+.route-privacy-note {
+  margin: 10px 0 0;
+  font-size: 13px;
+  color: var(--mute);
+}
+
+.day-map-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.day-map-jump,
+.day-map-ext {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12.5px;
+  font-weight: 600;
+  font-family: inherit;
+  padding: 6px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--hair);
+  background: #fff;
+  color: var(--accent-2);
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.day-map-jump:hover,
+.day-map-ext:hover {
+  border-color: var(--accent-2);
+  background: #F4F7FA;
+  color: var(--accent-2);
+}
+
 /* Tablet & Mobile Responsive Rules */
 @media (max-width: 960px) {
   .col-1-4, .col-5-12, .day-meta, .day-schedule, .span-10, .span-8 {
@@ -1373,6 +1522,13 @@ tbody td.strong {
   .omamori-grid {
     grid-template-columns: 1fr;
   }
+  .route-map-panel {
+    padding: 16px;
+    border-radius: 18px;
+  }
+  .route-iframe-wrap iframe {
+    height: 340px;
+  }
 }
 
 @media (max-width: 480px) {
@@ -1389,7 +1545,7 @@ tbody td.strong {
 }
 
 @media print {
-  .top-nav, .day-filter-bar, .copy-btn, .back-top, .lightbox, .vault-bar {
+  .top-nav, .day-filter-bar, .copy-btn, .back-top, .lightbox, .vault-bar, .route-tabs, .day-map-actions {
     display: none !important;
   }
   .day-block.is-hidden {
@@ -1411,7 +1567,7 @@ tbody td.strong {
     </div>
     <div class="nav-pills">
       <a class="nav-pill" href="#bookings">預訂總覽</a>
-      <a class="nav-pill" href="#pace">車程圖表</a>
+      <a class="nav-pill" href="#pace">路線與車程</a>
       <a class="nav-pill" href="#dining">每日高分餐廳</a>
       <a class="nav-pill" href="#itinerary">逐日行程</a>
       <a class="nav-pill" href="#heritage">景點歷史圖鑑</a>
@@ -1650,6 +1806,30 @@ tbody td.strong {
         <figcaption>單位：分鐘。估算依據機場、岡山市區西古松民宿、倉敷、總社 WORKMAN Plus 及岡山伊島 Sports DEPO 之間的平面與國道一般車程，不含塞車或中途休息。</figcaption>
       </figure>
     </div>
+
+    <div class="span-12 route-map-panel" id="routeMapPanel">
+      <h3>Google Maps 互動自駕路線圖（點選天數切換）</h3>
+      <p class="measure" style="margin-bottom: 4px; font-size: 15px;">直接在地圖上確認每日行車動線與停靠點順序，手機也可點右上按鈕一鍵開啟 Google Maps 導航。</p>
+      <div class="route-tabs" role="tablist" aria-label="切換每日 Google Maps 自駕路線">
+        <button type="button" class="route-tab active" role="tab" aria-selected="true" data-route-key="day1">Day 1 · 2/10 機場→AEON</button>
+        <button type="button" class="route-tab" role="tab" aria-selected="false" data-route-key="day2">Day 2 · 2/11 倉敷→Outlet</button>
+        <button type="button" class="route-tab" role="tab" aria-selected="false" data-route-key="day3">Day 3 · 2/12 吉備路→Workman</button>
+        <button type="button" class="route-tab" role="tab" aria-selected="false" data-route-key="day3b">Day 3 備案 · 鷲羽山→兒島</button>
+        <button type="button" class="route-tab" role="tab" aria-selected="false" data-route-key="day4">Day 4 · 2/13 後樂園→DEPO</button>
+        <button type="button" class="route-tab" role="tab" aria-selected="false" data-route-key="day5">Day 5 · 2/14 百名店→機場</button>
+      </div>
+      <div class="route-meta-bar">
+        <div class="route-stops">
+          <span class="badge" id="routeTimeBadge">約 50 分</span>
+          <span id="routeStopsText">A 岡山桃太郎機場 → B 西古松民宿周邊（大元站） → C 永旺夢樂城岡山 → D 返回民宿</span>
+        </div>
+        <a id="routeGmapsLink" class="route-open-btn" href="https://www.google.com/maps/dir/?api=1&origin=%E5%B2%A1%E5%B1%B1%E6%A1%83%E5%A4%AA%E9%83%8E%E7%A9%BA%E6%B8%AF&destination=%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82&waypoints=%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82%7C%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E5%B2%A1%E5%B1%B1&travelmode=driving" target="_blank" rel="noopener noreferrer">在 Google Maps 開啟導航 ↗</a>
+      </div>
+      <div class="route-iframe-wrap">
+        <iframe id="routeMapFrame" title="岡山五天四夜 Google Maps 自駕路線圖" src="https://maps.google.com/maps?saddr=%E5%B2%A1%E5%B1%B1%E6%A1%83%E5%A4%AA%E9%83%8E%E7%A9%BA%E6%B8%AF&daddr=%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82+to:%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E5%B2%A1%E5%B1%B1+to:%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82&dirflg=d&hl=zh-TW&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      <p class="route-privacy-note">隱私說明：公開路線圖以民宿鄰近的「JR 大元站（西古松民宿周邊）」作為起訖點定位（車程僅差約 1–2 分鐘）；實際精準門牌請於上方解鎖隱私後複製。</p>
+    </div>
   </section>
 
   <!-- 每日 Tabelog 高分長輩友善餐廳總覽 -->
@@ -1821,6 +2001,10 @@ tbody td.strong {
           <span class="badge">累積車程約 50 分</span>
           <span class="badge warm">全室內暖氣・無階梯</span>
         </div>
+        <div class="day-map-actions">
+          <button type="button" class="day-map-jump" data-route-jump="day1">🗺️ 在上方看地圖</button>
+          <a class="day-map-ext" href="https://www.google.com/maps/dir/?api=1&origin=%E5%B2%A1%E5%B1%B1%E6%A1%83%E5%A4%AA%E9%83%8E%E7%A9%BA%E6%B8%AF&destination=%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82&waypoints=%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82%7C%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E5%B2%A1%E5%B1%B1&travelmode=driving" target="_blank" rel="noopener noreferrer">Google Maps 導航 ↗</a>
+        </div>
       </div>
       <div class="day-schedule">
         <ul class="slot-list">
@@ -1887,6 +2071,10 @@ tbody td.strong {
         <div class="day-badges">
           <span class="badge">累積車程約 65 分</span>
           <span class="badge warm">山下平地休息・分組上山求御守</span>
+        </div>
+        <div class="day-map-actions">
+          <button type="button" class="day-map-jump" data-route-jump="day2">🗺️ 在上方看地圖</button>
+          <a class="day-map-ext" href="https://www.google.com/maps/dir/?api=1&origin=%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82&destination=%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82&waypoints=%E5%80%89%E6%95%B7%E7%BE%8E%E8%A6%B3%E5%9C%B0%E5%8C%BA%7C%E4%B8%89%E4%BA%95%E3%82%A2%E3%82%A6%E3%83%88%E3%83%AC%E3%83%83%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF%20%E5%80%89%E6%95%B7&travelmode=driving" target="_blank" rel="noopener noreferrer">Google Maps 導航 ↗</a>
         </div>
       </div>
       <div class="day-schedule">
@@ -2020,6 +2208,11 @@ tbody td.strong {
           <span class="badge">累積車程約 70 分</span>
           <span class="badge warm">免彎腰高設草莓・最順路 WORKMAN</span>
         </div>
+        <div class="day-map-actions">
+          <button type="button" class="day-map-jump" data-route-jump="day3">🗺️ 在上方看地圖</button>
+          <a class="day-map-ext" href="https://www.google.com/maps/dir/?api=1&origin=%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82&destination=%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82&waypoints=%E5%90%89%E5%82%99%E6%B4%A5%E5%BD%A6%E7%A5%9E%E7%A4%BE%7C%E8%BE%B2%E3%83%9E%E3%83%AB%E5%9C%92%E8%8A%B8%20%E5%90%89%E5%82%99%E8%B7%AF%E8%BE%B2%E5%9C%92%7C%E3%82%88%E3%81%93%E3%81%9F%E6%89%8B%E6%89%93%E3%81%86%E3%81%A9%E3%82%93%2C%20%E7%B7%8F%E7%A4%BE%E5%B8%82%7C%E5%82%99%E4%B8%AD%E5%9B%BD%E5%88%86%E5%AF%BA%7CWORKMAN%20Plus%20%E5%B2%A1%E5%B1%B1%E7%B7%8F%E7%A4%BE%E5%BA%97&travelmode=driving" target="_blank" rel="noopener noreferrer">Google Maps 導航 ↗</a>
+          <button type="button" class="day-map-jump" data-route-jump="day3b">🌊 鷲羽山備案地圖</button>
+        </div>
       </div>
       <div class="day-schedule">
         <ul class="slot-list">
@@ -2126,6 +2319,10 @@ tbody td.strong {
           <span class="badge">累積車程約 50 分</span>
           <span class="badge warm">岡山城電梯直達 4F・Sports DEPO</span>
         </div>
+        <div class="day-map-actions">
+          <button type="button" class="day-map-jump" data-route-jump="day4">🗺️ 在上方看地圖</button>
+          <a class="day-map-ext" href="https://www.google.com/maps/dir/?api=1&origin=%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82&destination=%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82&waypoints=%E5%B2%A1%E5%B1%B1%E5%BE%8C%E6%A5%BD%E5%9C%92%7C%E6%97%AC%E5%BD%A9%20%E3%81%AF%E3%82%84%E6%96%97%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82%E4%B8%AD%E5%8C%BA%E6%B5%9C%7C%E5%B2%A1%E5%B1%B1%E5%9F%8E%7C%E5%B2%A1%E5%B1%B1%E7%A5%9E%E7%A4%BE%7C%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%83%87%E3%83%9D%20%E5%B2%A1%E5%B1%B1%E4%BC%8A%E5%B3%B6%E5%BA%97&travelmode=driving" target="_blank" rel="noopener noreferrer">Google Maps 導航 ↗</a>
+        </div>
       </div>
       <div class="day-schedule">
         <ul class="slot-list">
@@ -2230,6 +2427,10 @@ tbody td.strong {
         <div class="day-badges">
           <span class="badge">累積車程約 45 分</span>
           <span class="badge warm">13:00 還車・優先行李</span>
+        </div>
+        <div class="day-map-actions">
+          <button type="button" class="day-map-jump" data-route-jump="day5">🗺️ 在上方看地圖</button>
+          <a class="day-map-ext" href="https://www.google.com/maps/dir/?api=1&origin=%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82&destination=%E5%B2%A1%E5%B1%B1%E6%A1%83%E5%A4%AA%E9%83%8E%E7%A9%BA%E6%B8%AF&waypoints=%E3%81%9F%E3%81%AC%E3%81%8D%E5%B1%8B%20%E6%9D%B1%E5%8F%A4%E6%9D%BE%E5%BA%97&travelmode=driving" target="_blank" rel="noopener noreferrer">Google Maps 導航 ↗</a>
         </div>
       </div>
       <div class="day-schedule">
@@ -3021,6 +3222,104 @@ tbody td.strong {
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
   }
+
+  // 6. Interactive Google Maps driving route switcher
+  var ROUTES = {
+    day1: {
+      origin: "岡山桃太郎空港",
+      stops: ["大元駅, 岡山市", "イオンモール岡山", "大元駅, 岡山市"],
+      time: "約 50 分",
+      label: "A 岡山桃太郎機場 → B 西古松民宿周邊（大元站） → C 永旺夢樂城岡山 → D 返回民宿"
+    },
+    day2: {
+      origin: "大元駅, 岡山市",
+      stops: ["倉敷美観地区", "三井アウトレットパーク 倉敷", "大元駅, 岡山市"],
+      time: "約 65 分",
+      label: "A 西古松民宿周邊（大元站） → B 倉敷美觀地區（阿智神社山下） → C 三井 Outlet 倉敷 → D 返回民宿"
+    },
+    day3: {
+      origin: "大元駅, 岡山市",
+      stops: ["吉備津彦神社", "農マル園芸 吉備路農園", "よこた手打うどん, 総社市", "備中国分寺", "WORKMAN Plus 岡山総社店", "大元駅, 岡山市"],
+      time: "約 70 分",
+      label: "A 民宿周邊 → B 吉備津彥神社 → C 農マル園芸草莓 → D よこた手打うどん → E 備中國分寺 → F WORKMAN Plus 總社店 → G 返回民宿"
+    },
+    day3b: {
+      origin: "大元駅, 岡山市",
+      stops: ["吉備津彦神社", "農マル園芸 吉備路農園", "鷲羽山展望台", "児島ジーンズストリート", "WORKMAN Plus 倉敷児島店", "大元駅, 岡山市"],
+      time: "備案約 110 分",
+      label: "A 民宿周邊 → B 吉備津彥神社 → C 農マル園芸 → D 鷲羽山展望台 → E 兒島牛仔褲街 → F WORKMAN Plus 倉敷兒島店 → G 返回民宿"
+    },
+    day4: {
+      origin: "大元駅, 岡山市",
+      stops: ["岡山後楽園", "旬彩 はや斗, 岡山市中区浜", "岡山城", "岡山神社", "スポーツデポ 岡山伊島店", "大元駅, 岡山市"],
+      time: "約 50 分",
+      label: "A 民宿周邊 → B 岡山後樂園 → C 旬彩 はや斗 → D 岡山城 → E 岡山神社 → F Sports DEPO 岡山伊島店 → G 返回民宿"
+    },
+    day5: {
+      origin: "大元駅, 岡山市",
+      stops: ["たぬき屋 東古松店", "岡山桃太郎空港"],
+      time: "約 45 分",
+      label: "A 西古松民宿周邊（大元站） → B たぬき屋 東古松店 → C 岡山桃太郎機場（TOYOTA 還車）"
+    }
+  };
+
+  function buildEmbedUrl(route) {
+    var daddr = route.stops.map(encodeURIComponent).join("+to:");
+    return "https://maps.google.com/maps?saddr=" + encodeURIComponent(route.origin) + "&daddr=" + daddr + "&dirflg=d&hl=zh-TW&output=embed";
+  }
+
+  function buildDirUrl(route) {
+    var dest = route.stops[route.stops.length - 1];
+    var wps = route.stops.slice(0, -1);
+    var url = "https://www.google.com/maps/dir/?api=1&origin=" + encodeURIComponent(route.origin) + "&destination=" + encodeURIComponent(dest);
+    if (wps.length) {
+      url += "&waypoints=" + encodeURIComponent(wps.join("|"));
+    }
+    return url + "&travelmode=driving";
+  }
+
+  var routeFrame = document.getElementById("routeMapFrame");
+  var routeTimeBadge = document.getElementById("routeTimeBadge");
+  var routeStopsText = document.getElementById("routeStopsText");
+  var routeGmapsLink = document.getElementById("routeGmapsLink");
+  var routePanel = document.getElementById("routeMapPanel");
+  var routeTabs = document.querySelectorAll(".route-tab");
+
+  function selectRoute(key, shouldScroll) {
+    var route = ROUTES[key];
+    if (!route) return;
+    routeTabs.forEach(function (tab) {
+      var active = tab.getAttribute("data-route-key") === key;
+      tab.classList.toggle("active", active);
+      tab.setAttribute("aria-selected", active ? "true" : "false");
+    });
+    if (routeTimeBadge) routeTimeBadge.textContent = route.time;
+    if (routeStopsText) routeStopsText.textContent = route.label;
+    if (routeGmapsLink) routeGmapsLink.href = buildDirUrl(route);
+    if (routeFrame) routeFrame.src = buildEmbedUrl(route);
+    if (shouldScroll && routePanel) {
+      routePanel.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+
+  routeTabs.forEach(function (tab) {
+    tab.addEventListener("click", function () {
+      selectRoute(tab.getAttribute("data-route-key"), false);
+    });
+  });
+
+  document.querySelectorAll(".day-map-jump").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      selectRoute(btn.getAttribute("data-route-jump"), true);
+    });
+  });
+
+  document.querySelectorAll(".day-tab[data-day-filter]").forEach(function (tab) {
+    tab.addEventListener("click", function () {
+      var dayKey = tab.getAttribute("data-day-filter");
+      if (ROUTES[dayKey]) selectRoute(dayKey, false);
+    });
+  });
 })();
 </script>
 </body>
