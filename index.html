@@ -1568,6 +1568,7 @@ tbody td.strong {
     <div class="nav-pills">
       <a class="nav-pill" href="#bookings">預訂總覽</a>
       <a class="nav-pill" href="#pace">路線與車程</a>
+      <a class="nav-pill" href="#holidays">假日避人潮</a>
       <a class="nav-pill" href="#dining">每日高分餐廳</a>
       <a class="nav-pill" href="#itinerary">逐日行程</a>
       <a class="nav-pill" href="#heritage">景點歷史圖鑑</a>
@@ -1783,9 +1784,9 @@ tbody td.strong {
           <text x="620" y="340" text-anchor="middle" font-family="Google Sans Code, monospace" font-size="13" fill="#4A5560">120 分鐘</text>
           <text x="385" y="366" text-anchor="middle" font-family="Plus Jakarta Sans, Noto Sans TC, sans-serif" font-size="13" fill="#4A5560">單日預估累積開車時間（分鐘）</text>
 
-          <text x="138" y="84" text-anchor="end" font-family="Plus Jakarta Sans, Noto Sans TC, sans-serif" font-size="14" font-weight="600" fill="#11161A">2/10 抵達・AEON</text>
-          <rect x="150" y="64" width="196" height="28" rx="4" fill="#1E3A5F"/>
-          <text x="356" y="83" font-family="Google Sans Code, Noto Sans TC, monospace" font-size="14" fill="#11161A">約 50 分鐘</text>
+          <text x="138" y="84" text-anchor="end" font-family="Plus Jakarta Sans, Noto Sans TC, sans-serif" font-size="14" font-weight="600" fill="#11161A">2/10 抵達・西松屋思夢樂</text>
+          <rect x="150" y="64" width="157" height="28" rx="4" fill="#1E3A5F"/>
+          <text x="317" y="83" font-family="Google Sans Code, Noto Sans TC, monospace" font-size="14" fill="#11161A">約 40 分鐘</text>
 
           <text x="138" y="138" text-anchor="end" font-family="Plus Jakarta Sans, Noto Sans TC, sans-serif" font-size="14" font-weight="600" fill="#11161A">2/11 吉備路・AEON</text>
           <rect x="150" y="118" width="294" height="28" rx="4" fill="#1E3A5F"/>
@@ -1811,7 +1812,7 @@ tbody td.strong {
       <h3>Google Maps 互動自駕路線圖（點選天數切換）</h3>
       <p class="measure" style="margin-bottom: 4px; font-size: 15px;">直接在地圖上確認每日行車動線與停靠點順序，手機也可點右上按鈕一鍵開啟 Google Maps 導航。</p>
       <div class="route-tabs" role="tablist" aria-label="切換每日 Google Maps 自駕路線">
-        <button type="button" class="route-tab active" role="tab" aria-selected="true" data-route-key="day1">Day 1 · 2/10 機場→AEON</button>
+        <button type="button" class="route-tab active" role="tab" aria-selected="true" data-route-key="day1">Day 1 · 2/10 機場→ハローズ・西松屋・思夢樂</button>
         <button type="button" class="route-tab" role="tab" aria-selected="false" data-route-key="day2">Day 2 · 2/11 吉備路→WM→AEON</button>
         <button type="button" class="route-tab" role="tab" aria-selected="false" data-route-key="day3">Day 3 · 2/12 倉敷→鷲羽山→田土浦公園</button>
         <button type="button" class="route-tab" role="tab" aria-selected="false" data-route-key="day3y">Day 3 加碼 · 鷲羽山→与島PA上橋</button>
@@ -1820,40 +1821,103 @@ tbody td.strong {
       </div>
       <div class="route-meta-bar">
         <div class="route-stops">
-          <span class="badge" id="routeTimeBadge">約 50 分</span>
-          <span id="routeStopsText">A 岡山桃太郎機場 → B 西古松民宿周邊（大元站） → C 永旺夢樂城岡山 → D 返回民宿</span>
+          <span class="badge" id="routeTimeBadge">約 40 分</span>
+          <span id="routeStopsText">A 岡山桃太郎機場 → B 西古松民宿周邊（大元站） → C ハローズ西古松モール（思夢樂・西松屋・24H 超市） → D 返回民宿</span>
         </div>
-        <a id="routeGmapsLink" class="route-open-btn" href="https://www.google.com/maps/dir/?api=1&origin=%E5%B2%A1%E5%B1%B1%E6%A1%83%E5%A4%AA%E9%83%8E%E7%A9%BA%E6%B8%AF&destination=%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82&waypoints=%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82%7C%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E5%B2%A1%E5%B1%B1&travelmode=driving" target="_blank" rel="noopener noreferrer">在 Google Maps 開啟導航 ↗</a>
+        <a id="routeGmapsLink" class="route-open-btn" href="https://www.google.com/maps/dir/?api=1&origin=%E5%B2%A1%E5%B1%B1%E6%A1%83%E5%A4%AA%E9%83%8E%E7%A9%BA%E6%B8%AF&destination=%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82&waypoints=%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82%7C%E3%83%8F%E3%83%AD%E3%83%BC%E3%82%BA%E8%A5%BF%E5%8F%A4%E6%9D%BE%E3%83%A2%E3%83%BC%E3%83%AB&travelmode=driving" target="_blank" rel="noopener noreferrer">在 Google Maps 開啟導航 ↗</a>
       </div>
       <div class="route-iframe-wrap">
-        <iframe id="routeMapFrame" title="岡山五天四夜 Google Maps 自駕路線圖" src="https://maps.google.com/maps?saddr=%E5%B2%A1%E5%B1%B1%E6%A1%83%E5%A4%AA%E9%83%8E%E7%A9%BA%E6%B8%AF&daddr=%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82+to:%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E5%B2%A1%E5%B1%B1+to:%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82&dirflg=d&hl=zh-TW&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <iframe id="routeMapFrame" title="岡山五天四夜 Google Maps 自駕路線圖" src="https://maps.google.com/maps?saddr=%E5%B2%A1%E5%B1%B1%E6%A1%83%E5%A4%AA%E9%83%8E%E7%A9%BA%E6%B8%AF&daddr=%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82+to:%E3%83%8F%E3%83%AD%E3%83%BC%E3%82%BA%E8%A5%BF%E5%8F%A4%E6%9D%BE%E3%83%A2%E3%83%BC%E3%83%AB+to:%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82&dirflg=d&hl=zh-TW&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
       </div>
       <p class="route-privacy-note">隱私說明：公開路線圖以民宿鄰近的「JR 大元站（西古松民宿周邊）」作為起訖點定位（車程僅差約 1–2 分鐘）；實際精準門牌請於上方解鎖隱私後複製。</p>
+    </div>
+  </section>
+
+  <!-- 日本當地假日與避開人潮攻略 -->
+  <section id="holidays" class="sec">
+    <h2>2027/02/10–02/14 日本當地假日與避開人潮攻略</h2>
+    <p class="measure">2027 年 2 月 11 日（週四）恰逢日本國定假日「<strong>建國紀念日（建国記念の日）</strong>」，許多日本人會於週五（2/12）請特休組成「<strong>飛び石連休</strong>（4 連休）」；此外，思夢樂（しまむら）與西松屋亦各有固定發放特賣チラシ及親子週末高峰。以下為五天行程的錯峰設計依據：</p>
+
+    <div class="dining-summary-grid">
+      <article class="dining-card">
+        <div class="dining-card-day">2/10（週三）· 日本平日｜人潮：低（避峰最佳）</div>
+        <h3 class="dining-card-name">しまむら水曜チラシ更新日 × 平日逛商場最空</h3>
+        <div class="dining-card-meta"><span class="tabelog-pill">避潮重點</span> · 搶先於假日人潮湧現前補齊用品</div>
+        <p class="dining-card-body">週三雖是思夢樂每週特賣廣告單（水曜チラシ）首日，但 10:00 開門早鳥搶購潮在中午即散去；我們於 <strong>16:40</strong> 入內逛「思夢樂＋西松屋＋ハローズ 24H 超市」，完美避開 2/11 國定假日西松屋午後 13:00–16:00 親子爆滿潮！<strong>留意思夢樂 19:00、西松屋 20:00 打烊，先逛 2F 再逛 1F 超市。</strong></p>
+        <div class="dining-card-foot">
+          <span>民宿旁ハローズ西古松モール（車程 2–3 分）</span>
+          <span>避開翌日起 4 天連假賣場潮</span>
+        </div>
+      </article>
+
+      <article class="dining-card">
+        <div class="dining-card-day">2/11（週四）· 日本國定假日「建国記念の日」｜人潮：高</div>
+        <h3 class="dining-card-name">風景名勝與親子量販店午後最擠 → 改走預約制</h3>
+        <div class="dining-card-meta"><span class="tabelog-pill">日本國定假日</span> · 全國放假・岡山冬季點燈續辦中</div>
+        <p class="dining-card-body">倉敷美觀、三井 Outlet、岡山後樂園及市區西松屋／思夢樂本日最易客滿與塞車。故我們<strong>避開倉敷與地面名園</strong>，改排 <strong>10:30 時段預約制「農マル園芸」高設草莓</strong>免排隊、07:00 即開的 WORKMAN 總社店，<strong>16:30 後轉進腹地極大的全室內 AEON MALL</strong> 逛街＋賞 1F「haremachi イルミネーション」燈飾。</p>
+        <div class="dining-card-foot">
+          <span>吉備津彥神社＋預約草莓＋WORKMAN＋AEON</span>
+          <span>預約鎖定人數・大型商場消化力高</span>
+        </div>
+      </article>
+
+      <article class="dining-card">
+        <div class="dining-card-day">2/12（週五）· 平日／「飛び石連休」橋假日｜人潮：中</div>
+        <h3 class="dining-card-name">部分上班族請假連休 → 09:30 早鳥進倉敷</h3>
+        <div class="dining-card-meta"><span class="tabelog-pill">橋假日（4 連休中間日）</span> · 較週四／六少但略高於一般平日</div>
+        <p class="dining-card-body">因夾在 2/11 假日與週末之間形成「飛び石連休」，部分日本國內旅客仍會出遊，但仍明顯比 2/11 與 2/13 輕鬆許多。建議 <strong>09:30 抵達倉敷美觀</strong>搶近處平面車位、<strong>11:45 提早進「鶴形」用午餐</strong>避開正午尖峰，午後開往鷲羽山與田土浦公園海邊人更清幽。</p>
+        <div class="dining-card-foot">
+          <span>倉敷美觀 → Outlet 快逛 → 瀨戶大橋雙視角</span>
+          <span>09:30 早進早吃完美錯峰</span>
+        </div>
+      </article>
+
+      <article class="dining-card">
+        <div class="dining-card-day">2/13（週六）· 週末＆しまむら土曜チラシ日｜人潮：中高</div>
+        <h3 class="dining-card-name">市區景點週末潮 → 後樂園 570 格車位＋預約包廂</h3>
+        <div class="dining-card-meta"><span class="tabelog-pill">土曜チラシ週末</span> · 市民親子外出高峰</div>
+        <p class="dining-card-body">週六不僅公園、城堡遊客增多，思夢樂週六特賣（土曜チラシ）亦帶來人潮（幸好我們 Day 1 已逛完！）。本日 <strong>09:45 早一步進停 570 格的後樂園停車場</strong>，<strong>12:00 預訂無障礙個室「旬彩 はや斗」</strong>免週末候位，下午去停車場極寬敞的單層賣場 Sports DEPO 採購。</p>
+        <div class="dining-card-foot">
+          <span>後樂園 → はや斗個室 → 岡山城／神社 → DEPO</span>
+          <span>個室訂位＋大型停車場免塞車</span>
+        </div>
+      </article>
+
+      <article class="dining-card">
+        <div class="dining-card-day">2/14（週日）· 週末＆日本情人節 Valentine's Day｜人潮：中高</div>
+        <h3 class="dining-card-name">車站百貨巧克力與返程潮 → 避市中心直往機場</h3>
+        <div class="dining-card-meta"><span class="tabelog-pill">日本情人節週末</span> · 岡山站與百貨甜品樓層最擠</div>
+        <p class="dining-card-body">週日加上日本情人節，AEON 岡山、天滿屋與岡山站周邊商場下午伴手禮櫃位極為擁擠。我們 <strong>10:00 退房後完全不進市中心百貨</strong>，改去車程僅 3–5 分、<strong>11:00 一開門即吃百名店「たぬき屋 東古松店」</strong>，飯後直接沿國道 53 號北上還車返台。</p>
+        <div class="dining-card-foot">
+          <span>たぬき屋 東古松店 → 國道 53 號 → OKJ 機場</span>
+          <span>遠離百貨尖峰・從容 13:00 還車</span>
+        </div>
+      </article>
     </div>
   </section>
 
   <!-- 每日 Tabelog 高分長輩友善餐廳總覽 -->
   <section id="dining" class="sec">
     <h2>每日 Tabelog 高分餐廳提案：溫潤合台灣人口味・適合 65 歲長輩</h2>
-    <p class="measure">挑選原則以「熱湯軟麵／現炊釜飯／鮮甜海鮮茶泡飯、少生冷重鹹、好停車或有室內座位、且避開當日公休」為標準（Day 1 班機 14:35 抵達故規劃晚餐，Day 2–5 皆為午餐主方案）。</p>
+    <p class="measure">挑選原則以「熱湯軟麵／現炊釜飯／鮮甜海鮮茶泡飯、少生冷重鹹、好停車或有室內座位、且避開當日公休」為標準（Day 1 班機 14:35 抵達並於民宿旁逛街採買，故改排步行 2 分鐘的高分海鮮和食，原 AEON 晚餐移至 Day 2 晚上）。</p>
 
     <div class="dining-summary-grid">
       <article class="dining-card">
         <div class="dining-card-day">DAY 1 晚餐 · 2/10（週三）</div>
-        <h3 class="dining-card-name">吾妻寿司 さんすて岡山店</h3>
-        <div class="dining-card-meta"><span class="tabelog-pill">Tabelog 約 3.42</span> · 11:00–22:00（無休）</div>
-        <p class="dining-card-body">1912 年創業岡山百年老舖。招牌「岡山ばら寿司」將溫潤壽司飯鋪滿穴子、鰆魚、蝦與醋漬蔬菜，口味鮮甜不生冷；亦有豆皮、玉子與茶碗蒸（備案：同在 AEON 7F 的「一人一釜五穀」釜炊烤魚定食）。</p>
+        <h3 class="dining-card-name">さかな処 和（なごみ）＋ ハローズ熟食備案</h3>
+        <div class="dining-card-meta"><span class="tabelog-pill">Retty 約 3.7 · 步行 2 分</span> · 17:00–22:00（2/10 週三營業）</div>
+        <p class="dining-card-body">離民宿步行僅 2 分鐘、魚舖出身經營的質感和食！生魚片、燉魚、天婦羅、鰻魚飯與外帶烤鯖魚壽司清鮮不膩（<strong>提醒：隔壁香徳園週三公休</strong>）。若長輩與寶寶累了想直接回屋，亦可於「ハローズ 24H 超市」現買現烤熟食與壽司回民宿舒服共餐。</p>
         <div class="dining-card-foot">
-          <span>岡山站 2F（與 AEON 地下連通）</span>
-          <button type="button" class="copy-btn" data-copy="086-227-7337">複製 086-227-7337</button>
+          <span>岡山市北區西古松 2-26-22</span>
+          <button type="button" class="copy-btn" data-copy="086-245-7635">複製 086-245-7635</button>
         </div>
       </article>
 
       <article class="dining-card">
-        <div class="dining-card-day">DAY 2 午餐 · 2/11（週四・建國紀念日）</div>
-        <h3 class="dining-card-name">よこた手打うどん（總社）</h3>
-        <div class="dining-card-meta"><span class="tabelog-pill">Tabelog 約 3.49</span> · 10:30–20:00（週一休）</div>
-        <p class="dining-card-body">昭和 47 年創業吉備路老牌名店（2/11 國定假日正常營業）。柴魚小魚乾高湯清甜合台灣長輩胃口，Q 彈手打烏龍麵搭現炸蝦天婦羅與「現炊料多釜飯」定食，長輩軟好入口且份量十足（小盛即一般碗量）。</p>
+        <div class="dining-card-day">DAY 2 午／晚餐 · 2/11（週四・建國紀念日）</div>
+        <h3 class="dining-card-name">よこた手打うどん（午）＆ 吾妻寿司（晚）</h3>
+        <div class="dining-card-meta"><span class="tabelog-pill">Tabelog 3.49（午）/ 3.42（晚）</span> · 2/11 皆營業</div>
+        <p class="dining-card-body"><strong>午餐（總社）：</strong>柴魚小魚乾清湯手打烏龍麵搭現炸天婦羅與釜飯（10:30–20:00）。<strong>晚餐（AEON 主力逛街後）：</strong>移至岡山站さんすて 2F「吾妻寿司」（岡山散壽司 <span class="mono">086-227-7337</span>）或 AEON 7F「一人一釜 五穀」現炊釜飯豆腐定食。</p>
         <div class="dining-card-foot">
           <span>總社市井手 1134-11（附專用停車場）</span>
           <button type="button" class="copy-btn" data-copy="0866-92-4472">複製 0866-92-4472</button>
@@ -1994,16 +2058,16 @@ tbody td.strong {
     <!-- DAY 1 -->
     <div id="day1" class="day-block" data-day="day1">
       <div class="day-meta">
-        <div class="day-date">DAY 1 · 2027/02/10（週三）</div>
-        <h3 class="day-title">抵達岡山、取車安頓與 AEON 採買</h3>
-        <p class="day-note">重點：確認 VOXY Hybrid 嬰兒座椅安裝牢固，先回民宿卸下大件行李，再到大型商場吹暖氣用晚餐與補齊四天備品。</p>
+        <div class="day-date">DAY 1 · 2027/02/10（週三・日本平日）</div>
+        <h3 class="day-title">抵達岡山、取車安頓 × 民宿旁 24H 超市 ＆ 西松屋・思夢樂一站補貨</h3>
+        <p class="day-note"><strong>省時又避開翌日國定假日人潮！</strong>開進民宿後只需 2–3 分鐘車程即達「<strong>ハローズ西古松モール</strong>」，同棟囊括 <strong>思夢樂（19:00 關）</strong>、<strong>西松屋（20:00 關）</strong>與 <strong>24H ハローズ超市</strong>！趁週三平日傍晚輕鬆逛完，完美避開 2/11 建國紀念日的親子擠店潮。</p>
         <div class="day-badges">
-          <span class="badge">累積車程約 50 分</span>
-          <span class="badge warm">全室內暖氣・無階梯</span>
+          <span class="badge">累積車程約 40 分</span>
+          <span class="badge warm">離民宿 2–3 分・週三避假日潮</span>
         </div>
         <div class="day-map-actions">
           <button type="button" class="day-map-jump" data-route-jump="day1">🗺️ 在上方看地圖</button>
-          <a class="day-map-ext" href="https://www.google.com/maps/dir/?api=1&origin=%E5%B2%A1%E5%B1%B1%E6%A1%83%E5%A4%AA%E9%83%8E%E7%A9%BA%E6%B8%AF&destination=%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82&waypoints=%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82%7C%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E5%B2%A1%E5%B1%B1&travelmode=driving" target="_blank" rel="noopener noreferrer">Google Maps 導航 ↗</a>
+          <a class="day-map-ext" href="https://www.google.com/maps/dir/?api=1&origin=%E5%B2%A1%E5%B1%B1%E6%A1%83%E5%A4%AA%E9%83%8E%E7%A9%BA%E6%B8%AF&destination=%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82&waypoints=%E5%A4%A7%E5%85%83%E9%A7%85%2C%20%E5%B2%A1%E5%B1%B1%E5%B8%82%7C%E3%83%8F%E3%83%AD%E3%83%BC%E3%82%BA%E8%A5%BF%E5%8F%A4%E6%9D%BE%E3%83%A2%E3%83%BC%E3%83%AB&travelmode=driving" target="_blank" rel="noopener noreferrer">Google Maps 導航 ↗</a>
         </div>
       </div>
       <div class="day-schedule">
@@ -2021,40 +2085,48 @@ tbody td.strong {
             <p class="slot-desc">從機場開車約 30–35 分鐘抵達 <span class="secret-link-slot is-locked" data-secret-href="airbnb_map_url" data-secret-text="airbnb_day1_link" data-masked-text="🔒 西古松獨棟民宿（解鎖開啟地圖）">🔒 西古松獨棟民宿（解鎖開啟地圖）</span>。房源備有 2 個免費停車位，從大門鑰匙盒取鑰匙進屋，先讓 65 歲長輩歇息並餵寶寶喝奶或副食品。</p>
             <div class="baby-care-box">
               <div class="baby-care-title">嬰兒照護｜西古松獨棟民宿（廚房熱水・私密哺乳與休息）</div>
-              <p class="baby-care-text">獨棟三房空間可讓寶寶安心爬行與午睡，利用廚房熱水壺現煮泡奶與清潔奶瓶，出門前務必裝滿保溫瓶（日本部分景點僅提供哺乳室，未必備有調乳熱水）。</p>
+              <p class="baby-care-text">獨棟三房空間可讓寶寶安心爬行與午睡，利用廚房熱水壺現煮泡奶與清潔奶瓶，出門前務必裝滿保溫瓶（購物商場以外部分地點未必備有調乳熱水器）。</p>
             </div>
           </li>
           <li>
-            <span class="slot-time">17:30</span><span class="slot-head">永旺夢樂城岡山 (AEON MALL Okayama) 抵達首晚晚餐與超市補給</span>
-            <p class="slot-desc">車程僅 8–10 分鐘。抵達首日先不趕著大採購（<strong>AEON 全館大逛街改排在 Day 2 下午 16:30 後的 3.5–4 小時</strong>），今天先帶長輩輕鬆享用岡山在地晚餐，餐後順路至 1F AEON STYLE 超市（營業至 23:00）購買隔日早餐、鮮奶、水果與寶寶尿布備品後回屋早睡。</p>
-            <div class="dining-box">
-              <div class="dining-head">
-                <span class="dining-badge">Day 1 Tabelog 高分晚餐</span>
-                <span class="dining-name">吾妻寿司 さんすて岡山店（JR 岡山站さんすて南館 2F）</span>
-                <span class="dining-score">Tabelog 約 3.42</span>
-              </div>
-              <p class="dining-desc">百年老舖分支，看板「岡山祭典散壽司（岡山ばら寿司）」將瀨戶內海蒸穴子、蝦與季節時蔬鋪在溫潤醋飯上，口味清鮮不膩且免啃魚刺，十分符合台灣人與 65 歲長輩口味；蛋奶素或偏好熱食者可改至 AEON MALL 7F <strong>「一人一釜 五穀」</strong>（現炊釜飯與豆腐定食，對面即餐廳街無障礙洗手間）。</p>
-              <div class="dining-meta">
-                <span><strong>營業：</strong>11:00–22:00（無公休）</span>
-                <span><strong>導航電話（AEON／岡山站鄰近）：</strong><strong class="mono">086-227-7337</strong></span>
-                <button type="button" class="copy-btn" data-copy="086-227-7337">複製餐廳電話</button>
-              </div>
-            </div>
+            <span class="slot-time">16:40</span><span class="slot-head">ハローズ西古松モール一站買齊：思夢樂 → 西松屋 → 24H ハローズ超市</span>
+            <p class="slot-desc">離民宿開車僅 <strong>2–3 分鐘</strong>（岡山市北區西古松西町 6-5，約 256–284 格免費停車位，含電梯）！<strong>請依打烊順序採購（避免撲空）</strong>：① 先上 2F 逛 <a href="https://www.shimamura.gr.jp/shop/map_detail_1910.html" target="_blank" rel="noopener noreferrer"><strong>ファッションセンターしまむら 西古松店（思夢樂）</strong></a>（<strong>10:00–19:00</strong>，幫長輩與全家人添購平價刷毛睡衣、發熱襪或居家服；雖週三為特賣「水曜チラシ」日，但傍晚早鳥人潮已退）；② 同 2F 無縫接軌 <a href="https://www.24028.jp/tenpo/detail.php?id=1910" target="_blank" rel="noopener noreferrer"><strong>西松屋 ハローズ西古松モール店</strong></a>（<strong>10:00–20:00</strong>，補齊寶寶尿布、副食品、濕紙巾與日本童裝；平日傍晚走道超寬敞好推車）；③ 下 1F 逛 <a href="https://www.halows.com/" target="_blank" rel="noopener noreferrer"><strong>ハローズ（Halows）西古松店</strong></a>（<strong>24 小時營業・全年無休</strong>，採買鮮奶、晴天之國水果、隔日早餐與飲料），同區還有 <strong>DAISO 大創</strong>與東鄰 <strong>くすりのレデイ 西古松店（藥妝 09:00–22:00）</strong>！<em>近距離超市備案：JR 大元站旁「マルナカ大元店」（西古松 2-1-104，07:00–24:00，車位 41 格，電話 <span class="mono">086-243-3010</span>）。</em></p>
             <div class="baby-care-box">
-              <div class="baby-care-title">嬰兒照護｜永旺夢樂城岡山（2F–7F 共 6 處嬰兒室・有熱水）</div>
-              <p class="baby-care-text">館內 <strong>2F 至 7F 每層樓均設有「赤ちゃんルーム（嬰兒室）」</strong>，內含獨立哺乳隔間、尿布台與<strong>免費調乳熱水器</strong>；6–7F 餐廳街旁即可直接泡奶與更換尿布。</p>
+              <div class="baby-care-title">嬰兒照護｜ハローズ西古松モール（電梯・1F 哺乳室附水槽與尿布垃圾桶・1F/2F 尿布台）</div>
+              <p class="baby-care-text">商場設有電梯往返 1F 超市與 2F 西松屋／思夢樂；<strong>1F 備有獨立哺乳室（附專用洗手台與尿布垃圾桶）</strong>，1F／2F 多功能廁所亦設尿布交換台；商場無熱水機，請攜帶民宿裝好之保溫瓶，急缺用品亦可現場於西松屋即時購買。</p>
             </div>
             <div class="spot-history-inline">
-              <div class="spot-thumb" data-lightbox data-caption="永旺夢樂城岡山外觀實景（來源：AEON MALL Okayama 官網）">
-                <img src="https://tw.aeonmall.global/_next/image?url=https%3A%2F%2F4ltg152e5bckmge3.public.blob.vercel-storage.com%2Fassets%2Fimages%2Fokayama%2Findex%2Fimg-kv_1.jpg&w=3840&q=75" alt="永旺夢樂城岡山外觀實景" loading="lazy" referrerpolicy="no-referrer">
+              <div class="spot-thumb" data-lightbox data-caption="ハローズ西古松モール外觀實景（來源：ハローズ公式サイト）">
+                <img src="https://www.halows.com/files/uploads/stores/store_img_392_1749794693.jpg" alt="ハローズ西古松モール外觀實景" loading="lazy" referrerpolicy="no-referrer">
               </div>
               <div>
-                <div class="spot-history-label">地標小史｜2014 年開業「晴之街 haremachi」西日本旗艦商場</div>
-                <p class="spot-history-text">前身為岡山縣立農業試驗場及都市更新用地的南館區，2014 年底作為連結岡山站地下通道的都會型旗艦商場開業，品牌概念「haremachi（晴れの街）」呼應岡山「晴天之國」美譽。</p>
+                <div class="spot-history-label">生活圈攻略｜離民宿僅 2–3 分鐘的 24H 複合購物中心・避開 2/11 假日人潮首選</div>
+                <p class="spot-history-text">發跡於廣島福山、深耕岡山與瀨戶內海的 24 小時生鮮超市「ハローズ（Halows）」，於西古松西町打造集合超市、思夢樂（2F）、西松屋（2F）、大創與藥妝的一站式社區商場。趁 2/10 週三平日傍晚完成補貨，既不用趕場跑遠，也能完美閃開翌日（2/11 建國紀念日）午後親子賣場爆滿人潮！</p>
                 <div class="spot-meta-row">
-                  <span>導航電話：<strong class="mono">086-803-6700</strong></span>
-                  <button type="button" class="copy-btn" data-copy="086-803-6700">複製導航電話</button>
+                  <span>思夢樂：<strong class="mono">086-239-9089</strong></span>
+                  <button type="button" class="copy-btn" data-copy="086-239-9089">複製思夢樂電話</button>
+                  <span>西松屋：<strong class="mono">070-6569-6940</strong></span>
+                  <button type="button" class="copy-btn" data-copy="070-6569-6940">複製西松屋電話</button>
+                  <span>ハローズ：<strong class="mono">086-243-0286</strong></span>
+                  <button type="button" class="copy-btn" data-copy="086-243-0286">複製超市電話</button>
                 </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <span class="slot-time">19:30</span><span class="slot-head">放回採買戰利品 → 民宿步行 2 分鐘「さかな処 和」晚餐（或超市熟食回屋吃）</span>
+            <p class="slot-desc">先開車 2–3 分鐘將戰利品卸回民宿，接著視長輩與寶寶精神決定：想吃熱呼呼桌菜可散步 2 分鐘到鄰居名店「さかな処 和」（或步行 6 分的「御料理 いとい」）；若想早點休息，直接享用剛剛在ハローズ現買的握壽司、關東煮與烤物回民宿客廳圍坐共餐（注意：步行 1 分鐘的中華料理「香徳園」固定週三公休）。</p>
+            <div class="dining-box">
+              <div class="dining-head">
+                <span class="dining-badge">Day 1 Tabelog／口碑高分晚餐</span>
+                <span class="dining-name">さかな処 和（なごみ｜民宿步行約 2 分）</span>
+                <span class="dining-score">Retty 約 3.7 · 週三營業</span>
+              </div>
+              <p class="dining-desc">魚舖出身店主親理的海鮮和食小館，距離民宿僅數步之遙，提供溫潤燉煮鮮魚、天婦羅、鰻魚飯與可外帶回屋的招牌「烤鯖魚壽司（焼さば寿司）」，讓剛搭完飛機的 65 歲長輩免再開車找車位（原 AEON MALL 晚餐與逛街主力集中至 Day 2 下午 16:30）。</p>
+              <div class="dining-meta">
+                <span><strong>營業：</strong>17:00–22:00（週一・第 1/3 週日休，2/10 週三營業）</span>
+                <span><strong>地址／導航電話：</strong>岡山市北區西古松 2-26-22 · <strong class="mono">086-245-7635</strong></span>
+                <button type="button" class="copy-btn" data-copy="086-245-7635">複製餐廳電話</button>
               </div>
             </div>
           </li>
@@ -2170,7 +2242,20 @@ tbody td.strong {
           </li>
           <li>
             <span class="slot-time">16:30</span><span class="slot-head">永旺夢樂城岡山 (AEON MALL Okayama) 全室內主力逛街＋晚餐（3.5–4 小時）</span>
-            <p class="slot-desc"><strong>為什麼把逛街主力壓在 AEON？</strong>倉敷三井 Outlet 屬於半戶外露天走廊且運動品牌與 WORKMAN／Sports DEPO 高度重疊；相比之下，離民宿僅 8 分鐘的 <strong>AEON MALL 岡山為 100% 全室內暖氣</strong>、聚集 300+ 間店（UNIQLO 4F、GU、旗艦無印良品 1F、HANDS 4F、3COINS+plus 3F、中川政七商店 2F、藥妝退稅與 B1F/1F 嬰幼兒用品），長輩吹暖氣歇腳喝茶、年輕人能從容逛到飽並在 6–7F 餐廳街吃晚餐，<strong>免吹寒風又不怕走失</strong>。</p>
+            <p class="slot-desc"><strong>為什麼把逛街主力壓在 AEON？</strong>倉敷三井 Outlet 屬於半戶外露天走廊且運動品牌與 WORKMAN／Sports DEPO 高度重疊；相比之下，離民宿僅 8 分鐘的 <strong>AEON MALL 岡山為 100% 全室內暖氣</strong>、聚集 300+ 間店（UNIQLO 4F、GU、旗艦無印良品 1F、HANDS 4F、3COINS+plus 3F、中川政七商店 2F 與藥妝退稅），1F 未来スクエア還可順賞截至 2/14 的「<strong>haremachi イルミネーション</strong>」冬季燈飾，長輩吹暖氣歇腳喝茶、年輕人從容逛到飽，<strong>免吹寒風又高容納度消化建國紀念日人潮</strong>。</p>
+            <div class="dining-box">
+              <div class="dining-head">
+                <span class="dining-badge">Day 2 Tabelog 高分晚餐</span>
+                <span class="dining-name">吾妻寿司 さんすて岡山店（JR 岡山站さんすて南館 2F・AEON 連通）</span>
+                <span class="dining-score">Tabelog 約 3.42</span>
+              </div>
+              <p class="dining-desc">百年老舖看板「岡山祭典散壽司（岡山ばら寿司）」將瀨戶內海蒸穴子、蝦與醋漬時蔬鋪在溫潤醋飯上，清鮮免啃魚刺十分合台灣長輩口味；蛋奶素或偏好暖胃熱食者可直接於 AEON MALL 7F <strong>「一人一釜 五穀」</strong>享用現炊釜飯與豆腐定食。</p>
+              <div class="dining-meta">
+                <span><strong>營業：</strong>11:00–22:00（2/11 國定假日正常營業）</span>
+                <span><strong>導航電話：</strong>AEON <strong class="mono">086-803-6700</strong> / 吾妻寿司 <strong class="mono">086-227-7337</strong></span>
+                <button type="button" class="copy-btn" data-copy="086-227-7337">複製吾妻寿司電話</button>
+              </div>
+            </div>
             <div class="baby-care-box">
               <div class="baby-care-title">嬰兒照護｜AEON MALL 岡山（2F–7F 共 6 處嬰兒室・全樓層調乳熱水）</div>
               <p class="baby-care-text">相較於其他商場，AEON MALL <strong>從 2F 到 7F 每層樓皆有獨立哺乳隔間、尿布台與免費熱水器</strong>（1F/B1F 超市也可補齊副食品與尿布），長輩逛累也可在休息沙發區照看寶寶。</p>
@@ -2512,7 +2597,7 @@ tbody td.strong {
       <article class="heritage-card">
         <div class="heritage-card-media" data-lightbox data-caption="永旺夢樂城岡山外觀實景（來源：AEON MALL Okayama 官網）">
           <img src="https://tw.aeonmall.global/_next/image?url=https%3A%2F%2F4ltg152e5bckmge3.public.blob.vercel-storage.com%2Fassets%2Fimages%2Fokayama%2Findex%2Fimg-kv_1.jpg&w=3840&q=75" alt="永旺夢樂城岡山外觀實景" loading="lazy" referrerpolicy="no-referrer">
-          <span class="heritage-day-tag">Day 1 &amp; Day 2 主力逛街 · 岡山市北區</span>
+          <span class="heritage-day-tag">Day 2 主力逛街 · 岡山市北區</span>
         </div>
         <div class="heritage-card-body">
           <div class="heritage-era">2014 年開業 · haremachi（晴之街）旗艦商場</div>
@@ -2709,7 +2794,7 @@ tbody td.strong {
       <li><span class="masked-chip is-locked" data-secret-text="toyota_source_label" data-masked-text="TOYOTA 租車預約確認單 •••••••••••">TOYOTA 租車預約確認單 •••••••••••</span>：<span class="secret-link-slot is-locked" data-secret-href="toyota_url" data-secret-text="gmail_car_label" data-masked-text="🔒 Gmail 租車確認信（解鎖後開啟）">🔒 Gmail 租車確認信（解鎖後開啟）</span>｜<a href="https://rent.toyota.co.jp/zh-tw/" target="_blank" rel="noopener noreferrer">TOYOTA Rent a Car 官網</a></li>
       <li>倉敷美觀與瀨戶大橋設施：<a href="https://www.okayama-japan.jp/en/spot/10736" target="_blank" rel="noopener noreferrer">倉敷美觀地區官方介紹</a>｜<a href="https://www.okayama-japan.jp/tw/spot/10808" target="_blank" rel="noopener noreferrer">倉敷常春藤廣場</a>｜<a href="https://www.kurashiki-tabi.jp/for/en/bikan.html" target="_blank" rel="noopener noreferrer">Kurashiki Sightseeing Official</a>｜<a href="https://www.okayama-japan.jp/en/spot/10804" target="_blank" rel="noopener noreferrer">倉敷市觀光休憩所資訊</a>｜<a href="https://www.okayama-kanko.jp/spot/10319" target="_blank" rel="noopener noreferrer">MITSUI OUTLET PARK 倉敷（岡山觀光WEB）</a>｜<a href="https://mitsui-shopping-park.com/tw/mop/kurashiki/info/child.html" target="_blank" rel="noopener noreferrer">三井 Outlet 倉敷親子設施</a>｜<a href="https://www.okayama-japan.jp/en/spot/10761" target="_blank" rel="noopener noreferrer">鷲羽山展望台</a>｜<a href="https://www.okayama-kanko.jp/spot/10762" target="_blank" rel="noopener noreferrer">田土浦公園（岡山觀光WEB）</a>｜<a href="https://www.seto-oohashi.com/" target="_blank" rel="noopener noreferrer">與島 PA（瀬戸大橋官網）</a></li>
       <li>岡山市區與吉備路景點：<a href="https://okayama-korakuen.jp/section/english/" target="_blank" rel="noopener noreferrer">岡山後樂園官網</a>｜<a href="https://okayama-castle.jp/guide-en/" target="_blank" rel="noopener noreferrer">岡山城官網</a>｜<a href="https://www.okayama-japan.jp/en/spot/13481" target="_blank" rel="noopener noreferrer">岡山城官方介紹</a>｜<a href="https://tw.aeonmall.global/mall/okayama" target="_blank" rel="noopener noreferrer">永旺夢樂城岡山</a>｜<a href="https://www.noumaru.jp/taiken.html" target="_blank" rel="noopener noreferrer">農マル園芸 吉備路農園草莓採果</a>｜<a href="https://www.okayama-kanko.jp/spot/10754" target="_blank" rel="noopener noreferrer">備中國分寺（岡山觀光WEB）</a></li>
-      <li>順路神社與採購分店：<a href="https://www.kibitsuhiko.or.jp/" target="_blank" rel="noopener noreferrer">吉備津彥神社官網</a>｜<a href="https://www.okayama-japan.jp/tw/spot/10623" target="_blank" rel="noopener noreferrer">吉備津彥神社觀光介紹</a>｜<a href="https://www.okayama-jinjya.or.jp/" target="_blank" rel="noopener noreferrer">岡山神社官網</a>｜<a href="https://www.okayama-japan.jp/tw/spot/10627" target="_blank" rel="noopener noreferrer">岡山神社觀光介紹</a>｜<a href="https://www.workman.co.jp/" target="_blank" rel="noopener noreferrer">WORKMAN 日本官網（岡山総社店／倉敷児島店）</a>｜<a href="https://www.alpen-group.jp/" target="_blank" rel="noopener noreferrer">Alpen Group／Sports DEPO 官網（岡山伊島店）</a></li>
+      <li>順路神社與採購分店：<a href="https://www.kibitsuhiko.or.jp/" target="_blank" rel="noopener noreferrer">吉備津彥神社官網</a>｜<a href="https://www.okayama-japan.jp/tw/spot/10623" target="_blank" rel="noopener noreferrer">吉備津彥神社觀光介紹</a>｜<a href="https://www.okayama-jinjya.or.jp/" target="_blank" rel="noopener noreferrer">岡山神社官網</a>｜<a href="https://www.okayama-japan.jp/tw/spot/10627" target="_blank" rel="noopener noreferrer">岡山神社觀光介紹</a>｜<a href="https://www.halows.com/" target="_blank" rel="noopener noreferrer">ハローズ西古松店（24H 超市）</a>｜<a href="https://www.24028.jp/tenpo/detail.php?id=1910" target="_blank" rel="noopener noreferrer">西松屋 ハローズ西古松モール店</a>｜<a href="https://www.shimamura.gr.jp/shop/map_detail_1910.html" target="_blank" rel="noopener noreferrer">ファッションセンターしまむら 西古松店（思夢樂）</a>｜<a href="https://www.workman.co.jp/" target="_blank" rel="noopener noreferrer">WORKMAN 日本官網（岡山総社店／倉敷児島店）</a>｜<a href="https://www.alpen-group.jp/" target="_blank" rel="noopener noreferrer">Alpen Group／Sports DEPO 官網（岡山伊島店）</a></li>
       <li>餐廳與親子設施參考：<a href="https://tabelog.com/" target="_blank" rel="noopener noreferrer">Tabelog 美食評分參考（吾妻寿司・お食事処 鶴形・よこた手打うどん・旬彩 はや斗・たぬき屋 東古松店）</a>｜<a href="https://en.aeonmall.global/mall/okayama/services-facilities" target="_blank" rel="noopener noreferrer">AEON MALL 岡山嬰兒室設施</a>｜<a href="https://mitsui-shopping-park.com/tw/mop/kurashiki/info/child.html" target="_blank" rel="noopener noreferrer">三井 Outlet 倉敷調乳設施</a></li>
       <li>氣候參考：<a href="https://weatherspark.com/m/143255/2/Average-Weather-in-February-in-Okayama-Japan" target="_blank" rel="noopener noreferrer">WeatherSpark — Okayama February Weather</a></li>
     </ol>
@@ -3205,9 +3290,9 @@ tbody td.strong {
   var ROUTES = {
     day1: {
       origin: "岡山桃太郎空港",
-      stops: ["大元駅, 岡山市", "イオンモール岡山", "大元駅, 岡山市"],
-      time: "約 50 分",
-      label: "A 岡山桃太郎機場 → B 西古松民宿周邊（大元站） → C 永旺夢樂城岡山 → D 返回民宿"
+      stops: ["大元駅, 岡山市", "ハローズ西古松モール", "大元駅, 岡山市"],
+      time: "約 40 分",
+      label: "A 岡山桃太郎機場 → B 西古松民宿周邊（大元站） → C ハローズ西古松モール（思夢樂・西松屋・24H 超市） → D 返回民宿"
     },
     day2: {
       origin: "大元駅, 岡山市",
