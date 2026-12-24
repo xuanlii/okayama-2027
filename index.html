@@ -1069,6 +1069,62 @@ tbody td.strong {
   margin-top: 24px;
 }
 
+.shopping-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 24px;
+}
+
+@media (max-width: 760px) {
+  .shopping-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.product-thumb {
+  height: 175px;
+  background: #FFFFFF;
+  border: 1px solid var(--hair);
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  margin-bottom: 4px;
+  cursor: zoom-in;
+  position: relative;
+}
+
+.product-thumb img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.product-thumb:hover img {
+  transform: scale(1.04);
+}
+
+.product-thumb-zoom {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(17, 22, 26, 0.62);
+  color: #FFFFFF;
+  font-size: 11px;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  pointer-events: none;
+}
+
 .dining-card {
   background: var(--surface);
   border: 1px solid var(--hair);
@@ -2654,8 +2710,12 @@ tbody td.strong {
     <p class="measure">整理自您指定的 4 項必買美食與萬用調味料！點選方框即可記錄購買進度（自動儲存在裝置瀏覽器中），並標註外觀辨識重點、超市貨架位置與託運／海關規定；找不到時可點按鈕複製日文品名詢問店員。</p>
     <div id="shopProgress" class="checklist-progress">已買到 0 / 4 項</div>
 
-    <div class="dining-summary-grid">
+    <div class="shopping-grid">
       <article class="dining-card">
+        <div class="product-thumb" data-lightbox data-caption="日清製粉ウェルナ「青の洞窟 Piccolino お肉の旨みあふれるボロネーゼ」（來源：日清製粉ウェルナ公式）">
+          <img src="https://www.nisshin-seifun-welna.com/index/products/product_file/file/4902110286939.jpg" alt="日清製粉ウェルナ 青の洞窟 冷凍義大利麵 官方包裝實拍" loading="lazy" referrerpolicy="no-referrer">
+          <span class="product-thumb-zoom">點擊放大</span>
+        </div>
         <div class="dining-card-day">冷凍食品區 · 🏠 日本民宿現吃（勿帶回台）</div>
         <label class="check-label" style="margin-bottom: 6px;">
           <input type="checkbox" data-shop-id="s1">
@@ -2670,6 +2730,10 @@ tbody td.strong {
       </article>
 
       <article class="dining-card">
+        <div class="product-thumb" data-lightbox data-caption="YAMAYA やまや「塗って焼いたら明太トースト」（來源：KALDI 公式）">
+          <img src="https://www.kaldi.co.jp/ec/img/933/4903085068933_M_2m.jpg" alt="YAMAYA 塗って焼いたら明太トースト 官方包裝實拍" loading="lazy" referrerpolicy="no-referrer">
+          <span class="product-thumb-zoom">點擊放大</span>
+        </div>
         <div class="dining-card-day">常溫抹醬區 · 🧳 放託運行李（勿手提）</div>
         <label class="check-label" style="margin-bottom: 6px;">
           <input type="checkbox" data-shop-id="s2">
@@ -2684,13 +2748,17 @@ tbody td.strong {
       </article>
 
       <article class="dining-card">
+        <div class="product-thumb" data-lightbox data-caption="ミツカン「かおりの蔵 丸搾りゆず」360ml（左瓶）（來源：Mizkan 公式）">
+          <img src="https://www.mizkan.co.jp/kaorinokura/images/kaorinokura-product.png" alt="Mizkan 味滋康 かおりの蔵 丸搾りゆず 玻璃瓶官方產品圖" loading="lazy" referrerpolicy="no-referrer">
+          <span class="product-thumb-zoom">點擊放大</span>
+        </div>
         <div class="dining-card-day">醬油／ぽん酢區 · 🧳 玻璃瓶妥善包裹放託運</div>
         <label class="check-label" style="margin-bottom: 6px;">
           <input type="checkbox" data-shop-id="s3">
           <span class="dining-card-name" style="font-size: 18px; margin: 0;">Mizkan 味滋康「かおりの蔵」柚子醋</span>
         </label>
         <div class="dining-card-meta"><span class="tabelog-pill">丸搾りゆず 360ml 瓶</span> · 參考價約 ¥398（未稅）</div>
-        <p class="dining-card-body"><strong>包裝辨識：</strong>黃底黑字直式酒標「かおりの蔵 丸搾りゆず」玻璃瓶裝，使用高知縣產柚子 100% 鮮榨。清爽柚香搭配鰹魚昆布高湯，沾火鍋、水餃、煎魚、燙青菜都百搭解膩。<br><strong>哪裡買：</strong>ハローズ西古松店／AEON STYLE 調味料區。<br><strong>行李提醒：</strong>為 <strong>360ml 玻璃瓶</strong>，請裝夾鏈袋並用衣物包裹妥當放<strong>託運行李</strong>。</p>
+        <p class="dining-card-body"><strong>包裝辨識：</strong>黃底黑字直式酒標「かおりの蔵 丸搾りゆず」玻璃瓶裝（圖左瓶），使用高知縣產柚子 100% 鮮榨。清爽柚香搭配鰹魚昆布高湯，沾火鍋、水餃、煎魚、燙青菜都百搭解膩。<br><strong>哪裡買：</strong>ハローズ西古松店／AEON STYLE 調味料區。<br><strong>行李提醒：</strong>為 <strong>360ml 玻璃瓶</strong>，請裝夾鏈袋並用衣物包裹妥當放<strong>託運行李</strong>。</p>
         <div class="dining-card-foot">
           <span>醬油／ぽん酢區・黃標玻璃瓶</span>
           <button type="button" class="copy-btn" data-copy="ミツカン かおりの蔵 丸搾りゆず 360ml">複製日文品名</button>
@@ -2698,6 +2766,10 @@ tbody td.strong {
       </article>
 
       <article class="dining-card">
+        <div class="product-thumb" data-lightbox data-caption="ヒガシマル「牡蠣だし醤油」400ml 減鹽 25%（來源：ヒガシマル醤油公式）">
+          <img src="https://www.higashimaru.co.jp/img/common/pdt/103/pdt_103.png" alt="東丸 ヒガシマル 牡蠣だし醤油 400ml 官方瓶裝實拍" loading="lazy" referrerpolicy="no-referrer">
+          <span class="product-thumb-zoom">點擊放大</span>
+        </div>
         <div class="dining-card-day">高湯醬油區 · 🧳 密封軟瓶放託運行李</div>
         <label class="check-label" style="margin-bottom: 6px;">
           <input type="checkbox" data-shop-id="s4">
@@ -2721,6 +2793,10 @@ tbody td.strong {
 
     <div class="dining-summary-grid">
       <article class="dining-card">
+        <div class="product-thumb" data-lightbox data-caption="山方永壽堂「きびだんご」桃子禮盒（來源：山方永壽堂公式）">
+          <img src="https://www.eijudo.co.jp/system/wp-content/uploads/2025/03/kibidango-open-1.webp" alt="山方永壽堂 吉備糰子桃子造型禮盒官方實拍" loading="lazy" referrerpolicy="no-referrer">
+          <span class="product-thumb-zoom">點擊放大</span>
+        </div>
         <div class="dining-card-day">桃太郎代表 · 常溫好帶・長輩＆蛋奶素友善</div>
         <label class="check-label" style="margin-bottom: 6px;">
           <input type="checkbox" data-souvenir-id="o1">
@@ -2735,6 +2811,10 @@ tbody td.strong {
       </article>
 
       <article class="dining-card">
+        <div class="product-thumb" data-lightbox data-caption="大手饅頭伊部屋「大手まんぢゅう」（來源：大手饅頭伊部屋公式）">
+          <img src="https://www.ohtemanjyu.co.jp/products/img/img01.jpg" alt="大手饅頭伊部屋 大手まんぢゅう 官方實拍" loading="lazy" referrerpolicy="no-referrer">
+          <span class="product-thumb-zoom">點擊放大</span>
+        </div>
         <div class="dining-card-day">日本三大饅頭 · 效期短約 7 天・建議 D4/D5 買</div>
         <label class="check-label" style="margin-bottom: 6px;">
           <input type="checkbox" data-souvenir-id="o2">
@@ -2749,6 +2829,10 @@ tbody td.strong {
       </article>
 
       <article class="dining-card">
+        <div class="product-thumb" data-lightbox data-caption="せとうち寿「白桃とチーズのおかやまラング」（來源：株式会社せとうち寿公式）">
+          <img src="https://www.setouchikotobuki.co.jp/img/item07_img.png" alt="白桃とチーズのおかやまラング 白桃起司貓舌餅官方實拍" loading="lazy" referrerpolicy="no-referrer">
+          <span class="product-thumb-zoom">點擊放大</span>
+        </div>
         <div class="dining-card-day">水果王國人氣王 · 🧳 果凍布丁務必放託運！</div>
         <label class="check-label" style="margin-bottom: 6px;">
           <input type="checkbox" data-souvenir-id="o3">
@@ -2763,6 +2847,10 @@ tbody td.strong {
       </article>
 
       <article class="dining-card">
+        <div class="product-thumb" data-lightbox data-caption="橘香堂「むらすゞめ（群雀燒）」（來源：橘香堂公式）">
+          <img src="https://img14.shop-pro.jp/PA01079/689/etc_base64/MjUwMTI5LTNi.jpg" alt="橘香堂 むらすゞめ 倉敷銘菓官方禮盒與點心實拍" loading="lazy" referrerpolicy="no-referrer">
+          <span class="product-thumb-zoom">點擊放大</span>
+        </div>
         <div class="dining-card-day">Day 3 倉敷美觀限定銘菓 · 蛋奶素友善</div>
         <label class="check-label" style="margin-bottom: 6px;">
           <input type="checkbox" data-souvenir-id="o4">
@@ -2777,6 +2865,10 @@ tbody td.strong {
       </article>
 
       <article class="dining-card">
+        <div class="product-thumb" data-lightbox data-caption="白十字（HAKUJUJI）「高原ブッセ」（來源：白十字公式）">
+          <img src="https://www.hakujuji-g.co.jp/images/item/111/111_10001_s1100.jpg" alt="白十字 HAKUJUJI 高原ブッセ 蒜山牛奶起司布雪蛋糕官方實拍" loading="lazy" referrerpolicy="no-referrer">
+          <span class="product-thumb-zoom">點擊放大</span>
+        </div>
         <div class="dining-card-day">蒜山牧場乳香甜點 · 鹹甜交織・蛋奶素友善</div>
         <label class="check-label" style="margin-bottom: 6px;">
           <input type="checkbox" data-souvenir-id="o5">
@@ -2791,13 +2883,17 @@ tbody td.strong {
       </article>
 
       <article class="dining-card">
+        <div class="product-thumb" data-lightbox data-caption="せとうち寿「黄にらえび煎餅」（來源：株式会社せとうち寿公式）">
+          <img src="https://www.setouchikotobuki.co.jp/img/item11_img.png" alt="せとうち寿 黄にらえび煎餅 岡山蝦仙貝官方實拍" loading="lazy" referrerpolicy="no-referrer">
+          <span class="product-thumb-zoom">點擊放大</span>
+        </div>
         <div class="dining-card-day">鹹食派必買 · 常溫長效・獨立包裝好分送</div>
         <label class="check-label" style="margin-bottom: 6px;">
           <input type="checkbox" data-souvenir-id="o6">
-          <span class="dining-card-name" style="font-size: 18px; margin: 0;">岡山寶「瀬戸内えびせんべい」蝦仙貝</span>
+          <span class="dining-card-name" style="font-size: 18px; margin: 0;">岡山蝦仙貝：瀬戸内えびせんべい ／ 黄にらえび煎餅</span>
         </label>
         <div class="dining-card-meta"><span class="tabelog-pill">YT 鹹零食首選</span> · 海鮮香酥脆</div>
-        <p class="dining-card-body">送給不愛吃甜食的親友首選！嚴選瀨戶內海小蝦揉入麵糰烘烤，蝦味濃郁酥脆、完全不油膩，獨立包裝且常溫效期長，也很適合在 VOXY 自駕路上當解饞點心或帶回台灣配茶小酌。</p>
+        <p class="dining-card-body">送給不愛吃甜食的親友首選！除了經典的岡山寶「<strong>瀬戸内えびせんべい</strong>」，圖中せとうち寿「<strong>黄にらえび煎餅</strong>」（揉入岡山名產黃韭菜與鮮蝦）也是站內與機場熱門款！蝦味濃郁酥脆、獨立包裝常溫效期長，配茶小酌都適合。</p>
         <div class="dining-card-foot">
           <span>さんすて南館 2F おみやげ街道／岡山機場</span>
           <button type="button" class="copy-btn" data-copy="瀬戸内えびせんべい">複製日文品名</button>
